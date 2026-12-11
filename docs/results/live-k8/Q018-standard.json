@@ -1,0 +1,145 @@
+{
+  "id": "Q018",
+  "mode": "standard",
+  "status": "ok",
+  "result": {
+    "question": "При каких условиях сотрудник техподдержки GitLab может переносить клиентские данные категории RED на рабочий ноутбук и что делать после закрытия обращения?",
+    "mode": "standard",
+    "requirements": [
+      {
+        "text": "Условия, при которых сотрудник техподдержки GitLab имеет право переносить клиентские данные категории RED на рабочий ноутбук.",
+        "query": "GitLab support RED data laptop policy",
+        "id": "R1"
+      },
+      {
+        "text": "Обязательные действия сотрудника техподдержки GitLab по работе с данными категории RED после закрытия обращения.",
+        "query": "GitLab support RED data handling post-ticket closure",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:7",
+        "text": "While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab Data Classification Standard, a limited exception exists for team members providing technical support to customers.\nTeam members are permitted to migrate RED classified customer data to their GitLab-managed laptops solely for the purposes of providing customer support services. This exception is subject to the following requirements:\nData migration is only permitted for active customer support cases\nCustomer data must be promptly deleted immediately upon resolution of the support case\nOn macOS, this must include emptying the Trash, or using the rm command-line utility (which skips the Trash).\nAll data handling activities must be logged and documented within the ZenDesk ticket",
+        "section": "GitLab Internal Acceptable Use Policy / Customer Support Data Exception",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 47,
+        "line_end": 54,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудники техподдержки GitLab могут переносить клиентские данные категории RED на рабочий ноутбук только для оказания услуг поддержки в рамках активных обращений.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:7"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Все действия по обработке данных категории RED должны быть задокументированы и зарегистрированы в тикете ZenDesk.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:7"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "После закрытия обращения клиентские данные категории RED должны быть незамедлительно удалены.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:7"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "При удалении данных категории RED на macOS необходимо очистить корзину или использовать утилиту командной строки rm для удаления данных в обход корзины.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:7"
+        ],
+        "id": "C4"
+      }
+    ],
+    "review": null,
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "GitLab support RED data laptop policy",
+          "GitLab support RED data handling post-ticket closure"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:7"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 3,
+      "input_tokens": 7332,
+      "output_tokens": 542,
+      "total_tokens": 7874,
+      "calls_with_usage": 3
+    },
+    "latency_seconds": 15.992861500009894
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 3,
+      "faithfulness": 4,
+      "citation_precision": 4
+    },
+    "denominator": {
+      "answer_completeness": 3,
+      "faithfulness": 4,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:7"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:7"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:7"
+        },
+        {
+          "claim_id": "C4",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:7"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:19:10.305238+00:00"
+}

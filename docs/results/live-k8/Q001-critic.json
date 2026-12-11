@@ -1,0 +1,142 @@
+{
+  "id": "Q001",
+  "mode": "critic",
+  "status": "ok",
+  "result": {
+    "question": "Можно ли получить возмещение расходов, если с момента покупки прошло 100 дней?",
+    "mode": "critic",
+    "requirements": [
+      {
+        "text": "Определить максимально допустимый срок подачи заявки на возмещение расходов после даты покупки.",
+        "query": "expense reimbursement submission deadline",
+        "id": "R1"
+      },
+      {
+        "text": "Уточнить, существуют ли исключения для возмещения расходов, если с момента покупки прошло 100 дней.",
+        "query": "expense reimbursement late submission policy",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:72",
+        "text": "The expense needs to be submitted in the same month as the event or if not possible due to the timing of the event, the latest acceptable submission will be before the end of the fiscal quarter that the event took place.\nExpense Type / Navan Policy Category: Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation)\nClassification: FY26 Team Building Budget",
+        "section": "Global Travel and Expense Policy / Team Building",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 583,
+        "line_end": 586,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:13",
+        "text": "Expenses flagged as \"Out of Policy\" in Navan may mean that the expense requires additional review due to requiring certain attachments (e.g., an approved issue) and approvals. Upon review, if more clarification is needed for a certain expense, the AP team will contact the team member via Navan to ask for justification of the transaction before approving or rejecting the expense.\nAny exception to the policy is granted or denied at the discretion of the AP Admins. If the Admins determine that additional input is required, they will escalate the request to the team member's manager to make a final decision. Exception approvals can be granted within the Navan tool or via a Compass ticket.\nThere will be occasions where if you have claimed an item and it needs to be reimbursed back to GitLab, you will need to follow the repayment process in Navan for submission of the funds.",
+        "section": "Global Travel and Expense Policy / 3.1 Out of Policy Transactions",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 71,
+        "line_end": 73,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:72"
+          ],
+          "reason": "Фрагмент прямо устанавливает крайний срок подачи расходов: текущий месяц или до конца финансового квартала."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:13"
+          ],
+          "reason": "Фрагмент подтверждает, что администраторы AP имеют право предоставлять исключения из политики."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:13"
+          ],
+          "reason": "Фрагмент подтверждает возможность эскалации запроса на исключение менеджеру сотрудника."
+        },
+        {
+          "claim_id": "C4",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:13"
+          ],
+          "reason": "Фрагмент подтверждает способы оформления одобрения исключений через Navan или Compass."
+        }
+      ],
+      "conflicts": [
+        {
+          "types": [
+            "conditional_contradictions"
+          ],
+          "requirement_ids": [
+            "R1",
+            "R2"
+          ],
+          "claim_ids": [
+            "C1",
+            "C2"
+          ],
+          "evidence_ids": [
+            "handbook/finance/expenses.txt:72",
+            "handbook/finance/expenses.txt:13"
+          ],
+          "description": "Существует конфликт между общим правилом о сроках подачи (до конца квартала) и возможностью получения исключения по усмотрению администраторов, что позволяет обойти стандартный срок в 100 дней.",
+          "resolved": false,
+          "resolution": ""
+        }
+      ]
+    },
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "expense reimbursement submission deadline",
+          "expense reimbursement late submission policy"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:72",
+          "handbook/finance/expenses.txt:13"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 8140,
+      "output_tokens": 1012,
+      "total_tokens": 9152,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 33.824262800015276
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 0,
+      "faithfulness": 0,
+      "citation_precision": 0
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 0,
+      "citation_precision": 0
+    },
+    "judgement": null
+  },
+  "recorded_at_utc": "2026-12-11T14:33:43.796546+00:00"
+}

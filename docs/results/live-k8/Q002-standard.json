@@ -1,0 +1,162 @@
+{
+  "id": "Q002",
+  "mode": "standard",
+  "status": "ok",
+  "result": {
+    "question": "Разрешается ли пользоваться корпоративным MacBook GitLab для личной почты или просмотра фильма?",
+    "mode": "standard",
+    "requirements": [
+      {
+        "text": "Разрешено ли использование корпоративного MacBook GitLab для личных целей, таких как проверка личной почты?",
+        "query": "personal use of company equipment",
+        "id": "R1"
+      },
+      {
+        "text": "Разрешено ли использование корпоративного MacBook GitLab для просмотра фильмов или развлекательного контента?",
+        "query": "acceptable use policy personal media",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/spending-company-money.txt:2",
+        "text": "1. As a public company, GitLab has an obligation to act in the best interests of the corporation and its shareholders. This obligation is shared by all team members and is the basis of our global travel and expense policy as a public company; team members must be thoughtful in spending the Company's money.\n1. Spending Company money includes travel and expenses.\n1. You may privately use GitLab property, a MacBook for example, to check your private e-mails or watch a movie as long as it does not violate the law, harm GitLab, or interfere with Intellectual Property. More details can be found in the Internal Acceptable Use Policy.\n1. File your expense report in a timely manner, as expense claims over 90 days from purchase date will not be reimbursed unless approved by your Manager.  The sooner it is submitted, the sooner you will get reimbursement.\n1. If team members knowingly submit expenses for reimbursement for personal purchases that are not covered in the expense policy, this is a violation of our Code of Business Conduct & Ethics.",
+        "section": "Spending Company Money / Guidelines",
+        "source_file": "data/raw/handbook/finance/spending-company-money.txt",
+        "line_start": 7,
+        "line_end": 11,
+        "url": "https://handbook.gitlab.com/handbook/finance/spending-company-money/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:3",
+        "text": "Acceptable Use and Security Requirements of Computing Resources at GitLab\nGitLab-managed assets are provided to conduct GitLab business, with consideration given for limited personal use subject to any conflicting statements contained in any individual employment contracts or agreements. Our company uses global electronic communications and resources as routine parts of our business activities. Personal and professional use of GitLab-managed assets are subject to security monitoring and protection, unless prohibited under the local laws of a respective Team Member's jurisdiction. It is essential that electronic resources used to perform company business are protected to ensure that these resources are accessible for business purposes and operated in a cost-effective manner, that our company's reputation is protected, and that we minimize the potential for legal risk.\nThose receiving GitLab-provided assets are responsible for exercising good judgment when using GitLab-managed computers and accessing GitLab-managed data.",
+        "section": "GitLab Internal Acceptable Use Policy / Procedure",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 22,
+        "line_end": 26,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудникам разрешено использовать корпоративный MacBook для личных целей, включая проверку личной почты или просмотр фильмов.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/spending-company-money.txt:2"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Личное использование корпоративного оборудования допустимо при условии, что оно не нарушает закон, не наносит вреда GitLab и не затрагивает интеллектуальную собственность компании.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/spending-company-money.txt:2"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "GitLab допускает ограниченное личное использование своих активов, если это не противоречит индивидуальным трудовым договорам или соглашениям.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Личное использование корпоративных ресурсов подлежит мониторингу безопасности, если иное не запрещено местным законодательством юрисдикции сотрудника.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C4"
+      },
+      {
+        "text": "При использовании корпоративных компьютеров для личных нужд сотрудники обязаны проявлять здравый смысл.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C5"
+      }
+    ],
+    "review": null,
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "personal use of company equipment",
+          "acceptable use policy personal media"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/spending-company-money.txt:2",
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 3,
+      "input_tokens": 9312,
+      "output_tokens": 727,
+      "total_tokens": 10039,
+      "calls_with_usage": 3
+    },
+    "latency_seconds": 13.0003127999953
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 4,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 5,
+      "citation_precision": 5
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/spending-company-money.txt:2"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/spending-company-money.txt:2"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:38:37.071540+00:00"
+}

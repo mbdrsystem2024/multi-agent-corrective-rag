@@ -1,0 +1,186 @@
+{
+  "id": "Q008",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "За сколько дней до поездки GitLab рекомендует бронировать внутренние и международные авиарейсы?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Определить рекомендуемый срок бронирования внутренних авиарейсов до даты поездки.",
+        "query": "domestic flight booking lead time",
+        "id": "R1"
+      },
+      {
+        "text": "Определить рекомендуемый срок бронирования международных авиарейсов до даты поездки.",
+        "query": "international flight booking lead time",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:25",
+        "text": "The system automatically flags the following as out-of-policy:\nFlight price selected is more expensive than the cheapest option + our buffer\nOut-of-policy air class is selected\nFlights booked less than 14 days in advance\nIf the flight selected triggers any of these criteria, an email will automatically be sent to your manager for approval. Please provide sufficient reasoning to make approval easier and faster.\nAfter 24 hours without any manual action (approved/denied) the booking will automatically be accepted.\nExpense Type / Navan Policy Category: Airfare",
+        "section": "Global Travel and Expense Policy / Common Out-of-policy Airfare Flags in Navan",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 145,
+        "line_end": 152,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "GitLab помечает бронирование авиарейсов менее чем за 14 дней до даты поездки как не соответствующее политике компании.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:25"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Бронирование авиабилетов менее чем за 14 дней требует автоматического уведомления руководителя для получения одобрения.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:25"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:25"
+          ],
+          "reason": "The document explicitly states that flights booked less than 14 days in advance are flagged as out-of-policy."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:25"
+          ],
+          "reason": "The document confirms that if a flight booking triggers the out-of-policy criteria (including the 14-day rule), an email is automatically sent to the manager for approval."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:25"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:25"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "domestic flight booking lead time",
+          "international flight booking lead time"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:25"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:25"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:25"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 5,
+      "input_tokens": 8168,
+      "output_tokens": 719,
+      "total_tokens": 8887,
+      "calls_with_usage": 5
+    },
+    "latency_seconds": 21.957168099994306
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 0,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "judgement": {
+      "covered_fact_ids": [],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:25"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:25"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:55:51.379098+00:00"
+}

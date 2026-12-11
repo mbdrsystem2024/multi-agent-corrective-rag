@@ -1,0 +1,167 @@
+{
+  "id": "Q010",
+  "mode": "critic",
+  "status": "ok",
+  "result": {
+    "question": "За сколько рабочих дней нужно предупредить о планируемом отпуске PTO на три дня?",
+    "mode": "critic",
+    "requirements": [
+      {
+        "text": "Определить срок уведомления о планируемом отпуске PTO продолжительностью три рабочих дня.",
+        "query": "PTO request notice period",
+        "id": "R1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+        "text": "We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.\nPTO Protocols (Planning and Coordination)\nDiscuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).\nCoordinate with your team and stakeholders, especially during popular holiday periods.\nManagers will evaluate PTO requests against team deliverables and business needs.\nIf a manager needs to request changes to your PTO plans, they will do so within 48 hours and specify which goal or result may be impacted.\nIf no compromise can be reached, escalate to your manager's manager.\nSome departments have specific windows when team presence is critical - check your department handbook page if applicable.",
+        "section": "Time Off Types / Overview",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 17,
+        "line_end": 26,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:39",
+        "text": "1. Notify Your Manager: Discuss and coordinate time-off with your manager in alignment with our Flexible PTO policy, providing as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).\n1. Document in Workday: You can enter Volunteer time directly into the Workday app, or through the Workday Slack integration.\nSelect the day(s) you need to take > Click “Time-Off” > Click “Volunteer” > Optional: add a comment > Click “Submit”\n1. Create a Coverage Plan: Arrange appropriate coverage for your responsibilities, set expectations around communication during your absence, plan for your return to work.",
+        "section": "Time Off Types / Request Process",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 265,
+        "line_end": 268,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Для планируемого отпуска PTO продолжительностью три рабочих дня необходимо предоставить уведомление как минимум за шесть рабочих дней.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Общее правило уведомления о PTO требует предоставлять как минимум в два раза больше рабочих дней, чем планируемая продолжительность отпуска.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Сотрудникам рекомендуется предоставлять уведомление о планируемом отпуске как можно раньше.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+          ],
+          "reason": "Оба фрагмента прямо указывают, что для 3 дней отпуска требуется минимум 6 рабочих дней уведомления."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+          ],
+          "reason": "Оба фрагмента содержат общее правило: уведомление должно составлять как минимум в два раза больше дней, чем планируемый отпуск."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+          ],
+          "reason": "Оба фрагмента содержат рекомендацию предоставлять уведомление как можно раньше."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "PTO request notice period"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:39"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 7886,
+      "output_tokens": 917,
+      "total_tokens": 8803,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 19.052160299994284
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 1,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 3,
+      "citation_precision": 6
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:3"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:3"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:3"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:59:19.366665+00:00"
+}

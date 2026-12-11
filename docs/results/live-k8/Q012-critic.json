@@ -1,0 +1,164 @@
+{
+  "id": "Q012",
+  "mode": "critic",
+  "status": "ok",
+  "result": {
+    "question": "Переносятся ли неиспользованные дни государственных праздников (public holidays) GitLab на следующий календарный год?",
+    "mode": "critic",
+    "requirements": [
+      {
+        "text": "Определить общую политику GitLab в отношении переноса неиспользованных дней государственных праздников (public holidays) на следующий календарный год.",
+        "query": "public holidays carry over policy",
+        "id": "R1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:7",
+        "text": "As a company that prides itself on a family & friends first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values Diversity, Inclusion & Belonging, public holidays will not be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday. This means YOU CAN CHOOSE the public holidays you want to take.\nAll team members will see a public holiday accrual balance in Workday.\nThe balance is country specific and was determined based on the local and/or contractual requirements.\nBalances are reviewed and updated if appropriate annually, based on benchmarked data for “National Holidays”.*\nThe balance must be used within the calendar year, unused public holiday balances will not rollover to the following calendar year.",
+        "section": "Time Off Types / Overview",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 49,
+        "line_end": 54,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:3",
+        "text": "You may take your Parental Leave all at once or split it into up to three segments. Read more here about how you should communicate and prepare for planned time away.\nWhen calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.\nIf your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.\nFAQ: What happens with public holidays while I'm on Parental Leave?\nGitLab’s Public Holiday policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.\nCoverage planning: We expect all team members taking parental leave to work with their manager to develop a strong coverage plan before they start their leave (when possible). If you would like support with coverage planning - or other career and transition support - check out Parentaly.",
+        "section": "Leave Types / Eligibility, Entitlement and Planning Your Leave",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 14,
+        "line_end": 19,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Неиспользованные дни государственных праздников в GitLab не переносятся на следующий календарный год.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:7"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Баланс дней государственных праздников должен быть использован в течение текущего календарного года.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:7",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Для сотрудников, находящихся в отпуске по уходу за ребенком, неиспользованные дни государственных праздников не переносятся на следующий год, за исключением случаев, когда это требуется по закону.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:7"
+          ],
+          "reason": "The handbook explicitly states that unused public holiday balances will not rollover to the following calendar year."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:7",
+            "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+          ],
+          "reason": "Both documents confirm that the public holiday balance must be used within the calendar year."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+          ],
+          "reason": "The policy for parental leave explicitly states that unused public holidays will not rollover unless statutorily required by law."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "public holidays carry over policy"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:7",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 7764,
+      "output_tokens": 757,
+      "total_tokens": 8521,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 38.855812399997376
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 3,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:7"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:7"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:05:44.174523+00:00"
+}

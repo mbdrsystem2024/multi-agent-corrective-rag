@@ -1,0 +1,206 @@
+{
+  "id": "Q009",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "Есть ли в GitLab годовой лимит на оплачиваемый отпуск PTO и какие согласования нужны для отпуска дольше 25 календарных дней подряд?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Существует ли годовой лимит на оплачиваемый отпуск (PTO) в GitLab?",
+        "query": "GitLab annual PTO limit",
+        "id": "R1"
+      },
+      {
+        "text": "Какие требования к согласованию отпуска продолжительностью более 25 календарных дней подряд?",
+        "query": "approval requirements for PTO longer than 25 consecutive calendar days",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:2",
+        "text": "GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and GitLab's overall Philosophy to Time Away from Work.\nOur Flexible PTO policy means that as long as you have coordinated with your manager about your planned time off and made a coverage plan, you are free to take PTO.\nGitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.\nAll team members are encouraged to take adequate time off to recharge.\nTeam members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy.",
+        "section": "Time Off Types / Overview",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 11,
+        "line_end": 16,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "В GitLab отсутствует установленный годовой лимит на количество дней оплачиваемого отпуска (PTO), которые сотрудник может использовать.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Для отпуска продолжительностью более 25 календарных дней подряд, включая выходные и праздничные дни, требуется специальное разрешение от непосредственного руководителя, People Business Partner и команды Absence Management Team.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Запрос на получение специального разрешения для длительного отпуска (свыше 25 дней) направляется по адресу leaves@gitlab.com.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+          ],
+          "reason": "The text explicitly states that GitLab does not set a specific limit on the amount of PTO a team member can take per year."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+          ],
+          "reason": "The text confirms that for time off exceeding 25 consecutive calendar days, special permission is required from the Manager, People Business Partner, and the Absence Management Team."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+          ],
+          "reason": "The text specifies that the Absence Management Team can be reached at leaves@gitlab.com for the required special permission."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2",
+          "C3"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "GitLab annual PTO limit",
+          "approval requirements for PTO longer than 25 consecutive calendar days"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2",
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 5,
+      "input_tokens": 12224,
+      "output_tokens": 982,
+      "total_tokens": 13206,
+      "calls_with_usage": 5
+    },
+    "latency_seconds": 24.26493340000161
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 5,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "denominator": {
+      "answer_completeness": 5,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:58:57.673127+00:00"
+}

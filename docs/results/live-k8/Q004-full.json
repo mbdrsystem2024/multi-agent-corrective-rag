@@ -1,0 +1,211 @@
+{
+  "id": "Q004",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "Через какую систему нужно проводить расход на один предмет стоимостью 5000 долларов, а через какую — свыше 5000 долларов?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Определить систему для оформления расходов на один предмет стоимостью ровно 5000 долларов.",
+        "query": "expense process 5000 USD item",
+        "id": "R1"
+      },
+      {
+        "text": "Определить систему для оформления расходов на один предмет стоимостью свыше 5000 долларов.",
+        "query": "expense process over 5000 USD item",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:7",
+        "text": "Team members should submit receipts for every business expense. For Non-US Team Members, receipts are required for all expenses. US Team Members are required to only submit receipts for any expenses over $50 USD.  Receipts must contain vendor name, date of purchase, listing of what was purchased, and contains a full breakout of the subtotal and tax amounts. Snapshot from phone/computer screen of Applications, Card/Bank Statements are not an acceptable form of receipt.\nTeam Members are not allowed to expense items on behalf of their managers.\nExpenses for gifts and entertainment must be incurred and reimbursed in accordance with GitLab's Gifts & Entertainment Policy and Antibribery Policy.\nExpense claims for a single item up to $5,000 can be expensed via Navan. >$5,000 needs to go through the procurement process in Zip.\nExpense claims over 90 days from purchase date will not be reimbursed unless approved by the Manager.",
+        "section": "Global Travel and Expense Policy / 3. General Guidelines",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 50,
+        "line_end": 54,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:64",
+        "text": "Use your best judgment identifying a local vendor. Please check out our Laptop Repair page for more info.\nNeeds to have an approved issue from the IT team.\nAP Admin needs to review expense for approved issue.\nExpense Type / Navan Policy Category: Office Supplies\nMarketing- related expenses\nSmall purchases for marketing events which are under $5,000 USD and which cannot be paid through the Procurement Process (Zip) are reimbursable.\nUp to $5,000 can be expensed via Navan.\n>$5,000 needs to go through the procurement process in Zip.\nExpense Type / Navan Policy Category: Marketing\nGL Code NON-COGS: Multiple- will be required to choose GL account\nGL Code COGS: Multiple- will be required to choose GL account",
+        "section": "Global Travel and Expense Policy / Internet",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 487,
+        "line_end": 501,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Расходы на один предмет стоимостью до 5000 долларов включительно оформляются через систему Navan.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:64"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Расходы на один предмет стоимостью свыше 5000 долларов должны проходить через процесс закупок в системе Zip.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:64"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:7",
+            "handbook/finance/expenses.txt:64"
+          ],
+          "reason": "Both fragments explicitly state that expense claims for a single item up to $5,000 can be expensed via Navan."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:7",
+            "handbook/finance/expenses.txt:64"
+          ],
+          "reason": "Both fragments explicitly state that expenses over $5,000 need to go through the procurement process in Zip."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:64"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:64"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "expense process 5000 USD item",
+          "expense process over 5000 USD item"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:64"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:7",
+              "handbook/finance/expenses.txt:64"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:7",
+              "handbook/finance/expenses.txt:64"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 5,
+      "input_tokens": 10523,
+      "output_tokens": 776,
+      "total_tokens": 11299,
+      "calls_with_usage": 5
+    },
+    "latency_seconds": 33.935158100008266
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 2,
+      "citation_precision": 4
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 2,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:64"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:64"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:42:40.254770+00:00"
+}

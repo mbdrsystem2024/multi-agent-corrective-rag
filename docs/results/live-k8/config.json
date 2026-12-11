@@ -1,0 +1,17 @@
+{
+  "backend": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "judge_model": "gemini-3.1-flash-lite",
+  "call_interval_seconds": 4.4,
+  "k": 8,
+  "max_retries": 2,
+  "corpus": "fabf5e226ba8d5d93210384711b58852cac7e71bebda64b19bf59ab30fad66b2",
+  "inputs": "4fc1c4e71c483325e1bdd0508207b81dfb98d5698d48d70ff62fd491b0d2e8c3",
+  "code": "3e1ffe56528c08d0673402ff966c4157d2d5b069c2b9f6efca11a64341f5b9d2",
+  "versions": {
+    "langgraph": "1.2.20",
+    "pydantic": "2.14.3",
+    "chromadb": "1.5.9",
+    "langchain-google-genai": "4.4.3"
+  }
+}

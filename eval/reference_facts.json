@@ -1,0 +1,368 @@
+{
+  "Q001": {
+    "query": "reimbursement for an expense 100 days after purchase",
+    "facts": [
+      "Расходы старше 90 дней обычно не возмещают",
+      "Возмещение возможно с одобрения руководителя"
+    ]
+  },
+  "Q002": {
+    "query": "personal email movies on a company MacBook acceptable use restrictions",
+    "facts": [
+      "Ограниченное личное использование разрешено",
+      "Нельзя нарушать закон",
+      "Нельзя причинять вред GitLab",
+      "Нельзя затрагивать интеллектуальную собственность"
+    ]
+  },
+  "Q003": {
+    "query": "expense receipt requirements for US and non-US employees",
+    "facts": [
+      "Вне США чеки нужны по всем расходам",
+      "В США чеки нужны для расходов свыше 50 долларов"
+    ]
+  },
+  "Q004": {
+    "query": "which system for a single item 5000 dollars and above",
+    "facts": [
+      "Ровно 5000 долларов за один предмет можно провести через Navan",
+      "Свыше 5000 долларов за один предмет применяется закупочная процедура в Zip"
+    ]
+  },
+  "Q005": {
+    "query": "expense submission deadline and fiscal quarter end dates",
+    "facts": [
+      "Отчёт подают до конца квартала, в котором понесли расходы",
+      "Даты конца кварталов — 31 января, 30 апреля, 31 июля, 31 октября"
+    ]
+  },
+  "Q006": {
+    "query": "100 dollar monitor reimbursement paid with 50 dollar gift card",
+    "facts": [
+      "Возмещают 50 долларов",
+      "Возмещается фактически потраченная сотрудником часть, без подарочной карты"
+    ]
+  },
+  "Q007": {
+    "query": "book business airfare outside Navan if cheaper alternative",
+    "facts": [
+      "Бронирование остаётся через Navan",
+      "О разнице можно сообщить команде расходов через Compass",
+      "Нужны скриншоты обоих тарифов"
+    ]
+  },
+  "Q008": {
+    "query": "how many days in advance book domestic and international flights",
+    "facts": [
+      "Внутренние рейсы рекомендуют бронировать минимум за 14 дней",
+      "Международные рейсы рекомендуют бронировать минимум за 21 день"
+    ]
+  },
+  "Q009": {
+    "query": "annual paid time off PTO limit approvals for more than 25 consecutive calendar days",
+    "facts": [
+      "Фиксированного годового лимита PTO нет",
+      "Порог специального согласования — свыше 25 календарных дней подряд, включая праздники и выходные",
+      "Требуется одобрение руководителя",
+      "Требуется одобрение People Business Partner",
+      "Требуется одобрение Absence Management Team"
+    ]
+  },
+  "Q010": {
+    "query": "notice in business days for planned PTO of three days",
+    "facts": [
+      "Уведомить нужно минимум за шесть рабочих дней",
+      "Отпуск нужно обсудить с руководителем"
+    ]
+  },
+  "Q011": {
+    "query": "manager timing and explanation for requesting changes to planned PTO",
+    "facts": [
+      "Руководитель сообщает в течение 48 часов",
+      "Руководитель поясняет, какая цель или результат могут пострадать"
+    ]
+  },
+  "Q012": {
+    "query": "carry unused public holidays to next calendar year",
+    "facts": [
+      "Неиспользованные дни государственных праздников не переносятся",
+      "Остаток нужно использовать в текущем календарном году"
+    ]
+  },
+  "Q013": {
+    "query": "number of paid sick days available and when eligibility begins",
+    "facts": [
+      "До 25 оплачиваемых дней",
+      "Период — скользящие 12 месяцев",
+      "Право с первого рабочего дня"
+    ]
+  },
+  "Q014": {
+    "query": "three consecutive sick days procedure and doctor note",
+    "facts": [
+      "Сообщить руководителю",
+      "Внести отсутствие в Workday как Out Sick",
+      "При отсутствии менее шести последовательных дней справка не нужна, если местное законодательство не требует её",
+      "Медицинские подробности руководителю можно не сообщать"
+    ]
+  },
+  "Q015": {
+    "query": "paid parental leave duration and number of periods",
+    "facts": [
+      "16 недель оплачиваемого родительского отпуска",
+      "Можно взять целиком либо разделить максимум на три периода"
+    ]
+  },
+  "Q016": {
+    "query": "work emails and compensation document approvals during parental leave",
+    "facts": [
+      "Не нужно отвечать на рабочие письма",
+      "Не нужно рассматривать или согласовывать документы о компенсациях",
+      "Не нужно входить в рабочие системы или соблюдать рабочие дедлайны"
+    ]
+  },
+  "Q017": {
+    "query": "return to work at 50 percent after parental leave duration Workday",
+    "facts": [
+      "Обычный ориентир — от двух до четырёх недель",
+      "Другую продолжительность можно согласовать индивидуально",
+      "Возвращение с нагрузкой 50% не оформляют в Workday",
+      "Одобрение Absence Management Team не требуется"
+    ]
+  },
+  "Q018": {
+    "query": "support employee customer RED data on work laptop what to do after ticket closure",
+    "facts": [
+      "Исключение применимо только к активным обращениям поддержки",
+      "После решения обращения данные незамедлительно удаляют",
+      "Операции с данными документируют и регистрируют в тикете Zendesk"
+    ]
+  },
+  "Q019": {
+    "query": "sharing GitLab computer credentials and third party accounts with colleagues",
+    "facts": [
+      "Запрещено передавать собственные учётные данные",
+      "Другим нельзя пользоваться своим корпоративным компьютером или аккаунтом",
+      "Есть исключение для одобренных SSO и аналогичных механизмов"
+    ]
+  },
+  "Q020": {
+    "query": "report harassment without confronting harasser who investigates complaint",
+    "facts": [
+      "Можно обратиться к Chief People Officer",
+      "Можно обратиться в Team Member Relations",
+      "Можно обратиться к People Business Partner",
+      "Беспристрастное расследование проводит People Business Partner либо независимая сторона по обстоятельствам и серьёзности случая"
+    ]
+  },
+  "Q021": {
+    "query": "manager frequency review team expenses and where to flag concerns",
+    "facts": [
+      "Проверяют все расходы команды ежемесячно.",
+      "О сомнениях сразу сообщают в Accounts Payable."
+    ]
+  },
+  "Q022": {
+    "query": "working days to process expense reports that need AP Admin review",
+    "facts": [
+      "Не позднее 7 рабочих дней с даты подачи."
+    ]
+  },
+  "Q023": {
+    "query": "Navan expense description field optional left blank consequences",
+    "facts": [
+      "Описание обязательно, даже если поле выглядит необязательным.",
+      "Расход вернут сотруднику для заполнения описания."
+    ]
+  },
+  "Q024": {
+    "query": "monthly reimbursement limit and approval after limit reached",
+    "facts": [
+      "Лимит составляет 10 000 долларов США или сумму в местной валюте.",
+      "После достижения лимита расходы одобряет команда Accounts Payable в Navan."
+    ]
+  },
+  "Q025": {
+    "query": "submit expense for internet prepaid for one year",
+    "facts": [
+      "Годовую сумму делят на 12 месяцев.",
+      "Расходы подают ежемесячно."
+    ]
+  },
+  "Q026": {
+    "query": "reimbursing work internet coworking during leave",
+    "facts": [
+      "Рабочие расходы, в том числе интернет и коворкинг, не возмещаются во время любого Leave."
+    ]
+  },
+  "Q027": {
+    "query": "is redacting personal data from expense receipts allowed or mandatory",
+    "facts": [
+      "Персональные данные на чеке можно скрыть.",
+      "Скрывать данные необязательно."
+    ]
+  },
+  "Q028": {
+    "query": "who grants expense policy exceptions and escalation for additional input",
+    "facts": [
+      "Решение об исключении принимают администраторы Accounts Payable.",
+      "При необходимости решение передают руководителю сотрудника."
+    ]
+  },
+  "Q029": {
+    "query": "Navan trip purpose internal meeting without customers versus prospect meeting",
+    "facts": [
+      "Для внутренней встречи без клиентов подходит Company meeting.",
+      "Для встречи с потенциальным клиентом подходит Customer visit."
+    ]
+  },
+  "Q030": {
+    "query": "domestic flight six consecutive hours class upgrade allowed",
+    "facts": [
+      "Можно выбрать следующий класс выше стандартного эконома.",
+      "Разрешённый класс должен быть ниже бизнес-класса."
+    ]
+  },
+  "Q031": {
+    "query": "preferred first step to address underperformance",
+    "facts": [
+      "Первый и предпочтительный шаг — коучинг."
+    ]
+  },
+  "Q032": {
+    "query": "support options for skill-based performance issues",
+    "facts": [
+      "Коучинг в устной или письменной форме.",
+      "Целевое обучение.",
+      "Дополнительные инструменты, ресурсы или рекомендации.",
+      "Наставника или коллегу-помощника на согласованный срок."
+    ]
+  },
+  "Q033": {
+    "query": "who should a manager inform promptly about suspected underperformance",
+    "facts": [
+      "Следует оперативно сообщить собственному руководителю."
+    ]
+  },
+  "Q034": {
+    "query": "document verbal performance coaching conversation and share record",
+    "facts": [
+      "Руководитель документирует беседу.",
+      "Запись передают сотруднику, чтобы к ней имели доступ обе стороны."
+    ]
+  },
+  "Q035": {
+    "query": "performance improvement plan written performance letter consult location statutory requirements",
+    "facts": [
+      "Руководителю следует обратиться в Team Member Relations.",
+      "Нужно учитывать законодательные требования по месту работы."
+    ]
+  },
+  "Q036": {
+    "query": "eligibility for internal transfer during underperformance remediation",
+    "facts": [
+      "Обычно переводы в этот период недоступны.",
+      "Исключение возможно, когда дело исключительно в несоответствии навыков.",
+      "Допуск решают руководитель и People Business Partner."
+    ]
+  },
+  "Q037": {
+    "query": "knowingly submit personal purchases outside expense policy reimbursement",
+    "facts": [
+      "Это нарушение Code of Business Conduct & Ethics."
+    ]
+  },
+  "Q038": {
+    "query": "groups covered by Code of Business Conduct and Ethics",
+    "facts": [
+      "Директора.",
+      "Должностные лица.",
+      "Сотрудники.",
+      "Подрядчики."
+    ]
+  },
+  "Q039": {
+    "query": "device evidence required by IT Ops before onboarding completion",
+    "facts": [
+      "Подтверждение шифрования устройства.",
+      "Серийный номер устройства."
+    ]
+  },
+  "Q040": {
+    "query": "Jamf setup company procured Macs versus employee purchased expensed Mac first day",
+    "facts": [
+      "Mac, закупленные GitLab, поставляются с настроенным Jamf.",
+      "При покупке Mac сотрудником с возмещением Jamf устанавливают в рамках задач безопасности первого дня."
+    ]
+  },
+  "Q041": {
+    "query": "forward confidential business messages to personal email automatic forwarding",
+    "facts": [
+      "Пересылка конфиденциальных рабочих писем на личный внешний адрес запрещена.",
+      "Автоматическая переадресация из рабочего аккаунта запрещена."
+    ]
+  },
+  "Q042": {
+    "query": "return GitLab owned computing assets separation and request during employment",
+    "facts": [
+      "Вычислительную технику GitLab возвращают при прекращении работы.",
+      "Компания вправе запросить возврат имущества в период работы независимо от оценки его стоимости."
+    ]
+  },
+  "Q043": {
+    "query": "hosted screenshot sharing tools approval and storage location",
+    "facts": [
+      "Требуется явное одобрение Security и Legal.",
+      "Скриншоты хранят локально или в папках Google Drive, связанных с рабочим аккаунтом GitLab."
+    ]
+  },
+  "Q044": {
+    "query": "written harassment complaint account required fields confidentiality",
+    "facts": [
+      "Нужно описать действия, которые вызвали обеспокоенность.",
+      "Нужно указать даты и время.",
+      "Нужно назвать участников и свидетелей.",
+      "Сообщение рассматривают конфиденциально."
+    ]
+  },
+  "Q045": {
+    "query": "manager immediate harassment escalation prevent retaliation during and after investigation",
+    "facts": [
+      "Сообщить People Business Partner.",
+      "Принимать меры против ответных действий и повторения проступка во время и после расследования."
+    ]
+  },
+  "Q046": {
+    "query": "automatic system emails during parental leave require action",
+    "facts": [
+      "Такие письма можно игнорировать, они не требуют действий."
+    ]
+  },
+  "Q047": {
+    "query": "parental leave overlaps four scheduled Family and Friends Days extension",
+    "facts": [
+      "Родительский отпуск продлевается на четыре дня."
+    ]
+  },
+  "Q048": {
+    "query": "paid emergency leave eligibility first day and qualifying situations",
+    "facts": [
+      "Это оплачиваемое отсутствие, доступное с первого рабочего дня.",
+      "Оно предназначено для неожиданных ситуаций, например стихийных бедствий или других чрезвычайных событий."
+    ]
+  },
+  "Q049": {
+    "query": "six days sick leave of absence USA submit request Tilt Okta",
+    "facts": [
+      "С шести дней отсутствия.",
+      "В США запрос подают в Tilt через Okta."
+    ]
+  },
+  "Q050": {
+    "query": "partial public holiday half day Workday",
+    "facts": [
+      "Такой праздник списывается целым днём.",
+      "Использовать часть дня нельзя."
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "Q007",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Можно ли бронировать деловой авиаперелёт вне Navan, если на другом сайте билет дешевле?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Правила бронирования деловых авиаперелетов через систему Navan.",
+        "query": "GitLab business travel booking Navan policy",
+        "id": "R1"
+      },
+      {
+        "text": "Возможность бронирования авиабилетов вне системы Navan при наличии более низкой цены на другом ресурсе.",
+        "query": "GitLab travel booking outside Navan lower price",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:18",
+        "text": "All business related flights need to be booked through Navan, and will be paid by GitLab travel card. For each flight search, Navan determines the price in real time. Also to note that while it is sometimes possible to find a cheaper flight outside of Navan, we get overall better rates in the aggregate with the buying power of the whole company. Even if a flight is cheaper outside of Navan, please book in Navan. Also submit a request under the Expenses -> Travel Related Expenses page of Compass with screenshots of Navan's rate and the other airlines rate so the Expense team can address with Navan.",
+        "section": "Global Travel and Expense Policy / Airfare",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 104,
+        "line_end": 104,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Все деловые авиаперелеты должны бронироваться через систему Navan.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Бронирование авиабилетов вне системы Navan запрещено, даже если на другом ресурсе цена ниже.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "При обнаружении более низкой цены вне Navan необходимо оформить запрос в разделе Expenses -> Travel Related Expenses на портале Compass, приложив скриншоты тарифов Navan и стороннего ресурса для информирования команды по расходам.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2",
+          "C3"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "GitLab business travel booking Navan policy",
+          "GitLab travel booking outside Navan lower price"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:18"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:18"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2",
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:18"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 7719,
+      "output_tokens": 570,
+      "total_tokens": 8289,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 80.26115360000404
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 3,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "denominator": {
+      "answer_completeness": 3,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:18"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:18"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/finance/expenses.txt:18"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:54:07.548134+00:00"
+}

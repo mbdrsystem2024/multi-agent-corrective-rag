@@ -1,0 +1,552 @@
+{
+  "id": "Q003",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Какие требования к чекам по рабочим расходам действуют для сотрудников GitLab в США и за пределами США?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Требования к подтверждающим документам (чекам) для сотрудников GitLab в США.",
+        "query": "expense receipt requirements US employees",
+        "id": "R1"
+      },
+      {
+        "text": "Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США.",
+        "query": "expense receipt requirements non-US employees",
+        "id": "R2"
+      },
+      {
+        "text": "Требования к формату и содержанию чеков при использовании сторонних сервисов или специфических локальных налоговых документов за пределами США.",
+        "query": "GitLab expense policy non-US tax receipt requirements",
+        "id": "R3"
+      },
+      {
+        "text": "Процедура и ограничения при возмещении расходов в валютах, отличных от USD, для сотрудников вне США.",
+        "query": "GitLab expense reimbursement currency conversion policy",
+        "id": "R4"
+      },
+      {
+        "text": "Specific procedures for handling missing receipts beyond the affidavit process.",
+        "query": "GitLab expense policy missing receipt procedure",
+        "id": "R5"
+      },
+      {
+        "text": "Specific requirements for local tax-compliant receipts in non-US jurisdictions.",
+        "query": "GitLab expense policy non-US local tax receipt compliance",
+        "id": "R6"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:7",
+        "text": "Team members should submit receipts for every business expense. For Non-US Team Members, receipts are required for all expenses. US Team Members are required to only submit receipts for any expenses over $50 USD.  Receipts must contain vendor name, date of purchase, listing of what was purchased, and contains a full breakout of the subtotal and tax amounts. Snapshot from phone/computer screen of Applications, Card/Bank Statements are not an acceptable form of receipt.\nTeam Members are not allowed to expense items on behalf of their managers.\nExpenses for gifts and entertainment must be incurred and reimbursed in accordance with GitLab's Gifts & Entertainment Policy and Antibribery Policy.\nExpense claims for a single item up to $5,000 can be expensed via Navan. >$5,000 needs to go through the procurement process in Zip.\nExpense claims over 90 days from purchase date will not be reimbursed unless approved by the Manager.",
+        "section": "Global Travel and Expense Policy / 3. General Guidelines",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 50,
+        "line_end": 54,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:36",
+        "text": "To be used for team activities and food/beverages.\nEach Team Member must submit their own receipts for reimbursement, so ensure to separate billing when going to meals with groups of Team Members. If this is not practicable to do due to the group size, then the most senior Team Member present should pay the bill and submit for reimbursement.\n$80 limit per person per meal.\nTips are acceptable up to 20% and should be detailed accordingly in the description box. This should be included in the final price to stay within the Policy limits. For US team members, cash tips under $50 do not need a receipt.\nPlease also add a description for the trip/reason for travel.\nExpense Type / Navan Policy Category: Traveling: Team Events and meals",
+        "section": "Global Travel and Expense Policy / Traveling: Team Events and Meals",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 232,
+        "line_end": 238,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:34",
+        "text": "If you decide to stay with friends or family instead of a hotel / Airbnb for a business trip, you may expense up to a $50 appropriate host/hostess gift.\nExpense Type / Navan Policy Category: Lodging\nMeals: Company Provided while Traveling\nMeals while traveling on Company business  are reimbursable, up to $120 USD (or local equivalent currency) per day.\nEach Team Member must submit their own receipts for reimbursement, so ensure to separate billing when going to meals with groups of Team Members. If this is not practicable to do due to the group size, then the most senior Team Member present should pay the bill and submit for reimbursement.\nTo be used for team activities and food/beverages associated with travel on Company business. Refer to our Travel Handbook Page.\nTips are acceptable up to 20% and should be detailed accordingly in the description box. This should be included in the final price to stay within the Policy limits. For US team members, cash tips under $50 do not need a receipt.\nPlease also add a description for the trip/reason for travel.",
+        "section": "Global Travel and Expense Policy / Self Stay Incentive Policy",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 216,
+        "line_end": 226,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:76",
+        "text": "If a Team Member is missing a receipt, a Missing Receipt Affidavit will need to be completed and attached to the expense when submitted. Missing Receipt Affidavit located here (please ensure to make a copy). When attaching the receipt affidavit, the Team Member should attach the document as a PDF.",
+        "section": "Global Travel and Expense Policy / 4.3 Missing Receipt Affidavit",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 619,
+        "line_end": 619,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:10",
+        "text": "Personal credits and gift cards: GitLab will reimburse only the actual out-of-pocket amount paid by the employee. If personal credits, gift cards, rewards points, or other discounts are applied to a business purchase, reimbursement will be limited to the net amount charged to the employee's personal payment method.\nExample: An employee purchases a $100 monitor and applies a $50 gift card. GitLab will reimburse $50 (the amount actually paid), not the pre-discount price of $100.\nExpense items must clearly state if the spend includes amounts for clients / non-Team Members. Tax requirements in certain countries require us to account for client spending differently.\nAnything submitted outside of these guidelines will be flagged as Out of Policy.\nAll work-related expenses (internet, co-working space, other monthly subscription, etc.) are not reimbursable while on Leave of any kind.",
+        "section": "Global Travel and Expense Policy / 3. General Guidelines",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 61,
+        "line_end": 65,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:11",
+        "text": "For PEO's, as you are aware with Navan, the system will automatically reimburse in the currency of the GitLab organization you are employed. To ensure you are reimbursed in the currency in which your PEO needs to be invoiced please submit your expenses in the payment currency you will be invoicing the PEO in. i.e. if you invoice your PEO in USD, then convert the expense into USD prior to submitting the expense report in Navan. This will then allow you to know the exact amount to invoice the PEO every month. If this is not doable then we will convert the currency using the FX rates from Netsuite on the day this expense is transferred to payroll for payment to the PEO. To find out the actual amount submitted in Navan, we can provide you a list of the expenses submitted for each month.  Please request this monthly by submitting a Compass ticket so we can provide you the needed information.",
+        "section": "Global Travel and Expense Policy / 3. General Guidelines",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 66,
+        "line_end": 66,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:17",
+        "text": "Payment method\nGitLab's default payment method in Navan is a central company card.\nPayment varies based on travel transaction type - air, hotel, car or rail (where applicable).\nAirfare: All airfare is charged immediately at the time of booking to the card on file. GitLab's central card is the default payment method in the system and will always be available.\nFollowing expenses are categorized for reimbursement purposes with specific policy definition attached to it. The limits below are in USD, please use local currency equivalents when considering other currencies.",
+        "section": "Global Travel and Expense Policy / 4. PROCEDURES",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 92,
+        "line_end": 98,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:52",
+        "text": "These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\nAs you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\nExisting Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.",
+        "section": "Global Travel and Expense Policy / Equipment",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 380,
+        "line_end": 382,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудники GitLab в США обязаны предоставлять чеки только для расходов, превышающих 50 долларов США.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Сотрудники GitLab за пределами США обязаны предоставлять чеки для всех без исключения рабочих расходов.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Чеки должны содержать наименование продавца, дату покупки, перечень приобретенных товаров или услуг, а также полную расшифровку промежуточной суммы и суммы налогов.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Снимки экрана приложений или выписки по банковским картам/счетам не являются допустимой формой чека.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7"
+        ],
+        "id": "C4"
+      },
+      {
+        "text": "Для сотрудников в США не требуется чек на чаевые наличными, если их сумма составляет менее 50 долларов.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:36",
+          "handbook/finance/expenses.txt:34"
+        ],
+        "id": "C5"
+      },
+      {
+        "text": "При отсутствии чека сотрудник должен заполнить и приложить к отчету об расходах форму «Аффидевит об отсутствии чека» (Missing Receipt Affidavit) в формате PDF.",
+        "requirement_ids": [
+          "R5"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:76"
+        ],
+        "id": "C6"
+      },
+      {
+        "text": "Сотрудники, работающие через PEO, должны подавать расходы в той валюте, в которой они выставляют счета своему PEO, чтобы обеспечить корректное возмещение.",
+        "requirement_ids": [
+          "R4"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:11"
+        ],
+        "id": "C7"
+      },
+      {
+        "text": "Если подача расходов в валюте выставления счета PEO невозможна, конвертация будет произведена по курсу Netsuite на день передачи расходов в расчет заработной платы.",
+        "requirement_ids": [
+          "R4"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:11"
+        ],
+        "id": "C8"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C3",
+          "C4",
+          "C5"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:36",
+          "handbook/finance/expenses.txt:34"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:7"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R3",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "The provided text does not specify unique format or content requirements for local tax documents or third-party service receipts outside the US, beyond the general requirement for vendor name, date, items, and tax breakdown.",
+        "query": "GitLab expense policy non-US specific tax receipt requirements"
+      },
+      {
+        "requirement_id": "R4",
+        "status": "full",
+        "claim_ids": [
+          "C7",
+          "C8"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:11"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R5",
+        "status": "full",
+        "claim_ids": [
+          "C6"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:76"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R6",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти доказательство для аспекта: Specific requirements for local tax-compliant receipts in non-US jurisdictions.",
+        "query": "GitLab expense policy non-US local tax receipt compliance"
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "expense receipt requirements US employees",
+          "expense receipt requirements non-US employees"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:7",
+          "handbook/finance/expenses.txt:36",
+          "handbook/finance/expenses.txt:34",
+          "handbook/finance/expenses.txt:76"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab в США.",
+            "query": "expense receipt requirements US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab в США."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США.",
+            "query": "expense receipt requirements non-US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Требования к формату и содержанию чеков при использовании сторонних сервисов или специфических локальных налоговых документов за пределами США.",
+            "query": "GitLab expense policy non-US tax receipt requirements"
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Процедура и ограничения при возмещении расходов в валютах, отличных от USD, для сотрудников вне США.",
+            "query": "GitLab expense reimbursement currency conversion policy"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "expense receipt requirements US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab в США.",
+          "expense receipt requirements non-US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США.",
+          "GitLab expense policy non-US tax receipt requirements",
+          "GitLab expense reimbursement currency conversion policy"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:10",
+          "handbook/finance/expenses.txt:11",
+          "handbook/finance/expenses.txt:17",
+          "handbook/finance/expenses.txt:52"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab в США.",
+            "query": "expense receipt requirements US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab в США."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США.",
+            "query": "expense receipt requirements non-US employees — required evidence: Нужно найти подтверждение аспекта: Требования к подтверждающим документам (чекам) для сотрудников GitLab за пределами США."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The policy mentions that tax requirements in certain countries require accounting for client spending differently, but does not provide specific guidance on format or content for local tax-compliant documents beyond general receipt requirements.",
+            "query": "GitLab expense policy non-US local tax receipt requirements"
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Процедура и ограничения при возмещении расходов в валютах, отличных от USD, для сотрудников вне США.",
+            "query": "GitLab expense reimbursement currency conversion policy — required evidence: Нужно найти подтверждение аспекта: Процедура и ограничения при возмещении расходов в валютах, отличных от USD, для сотрудников вне США."
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Specific procedures for handling missing receipts beyond the affidavit process.",
+            "query": "GitLab expense policy missing receipt procedure"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "queries": [
+          "GitLab expense policy non-US local tax receipt requirements",
+          "GitLab expense reimbursement currency conversion policy — required evidence: Нужно найти подтверждение аспекта: Процедура и ограничения при возмещении расходов в валютах, отличных от USD, для сотрудников вне США.",
+          "GitLab expense policy missing receipt procedure"
+        ],
+        "new_evidence_ids": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:7",
+              "handbook/finance/expenses.txt:36",
+              "handbook/finance/expenses.txt:34"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:7"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The provided text does not specify unique format or content requirements for local tax documents or third-party service receipts outside the US, beyond the general requirement for vendor name, date, items, and tax breakdown.",
+            "query": "GitLab expense policy non-US specific tax receipt requirements"
+          },
+          {
+            "requirement_id": "R4",
+            "status": "full",
+            "claim_ids": [
+              "C7",
+              "C8"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:11"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R5",
+            "status": "full",
+            "claim_ids": [
+              "C6"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:76"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Specific requirements for local tax-compliant receipts in non-US jurisdictions.",
+            "query": "GitLab expense policy non-US local tax receipt compliance"
+          }
+        ]
+      }
+    ],
+    "stop_reason": "budget",
+    "usage": {
+      "calls": 10,
+      "input_tokens": 41949,
+      "output_tokens": 3640,
+      "total_tokens": 45589,
+      "calls_with_usage": 10
+    },
+    "latency_seconds": 50.21379860001616
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 8,
+      "citation_precision": 8
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 8,
+      "citation_precision": 9
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C4",
+          "evidence_id": "handbook/finance/expenses.txt:7"
+        },
+        {
+          "claim_id": "C5",
+          "evidence_id": "handbook/finance/expenses.txt:36"
+        },
+        {
+          "claim_id": "C6",
+          "evidence_id": "handbook/finance/expenses.txt:76"
+        },
+        {
+          "claim_id": "C7",
+          "evidence_id": "handbook/finance/expenses.txt:11"
+        },
+        {
+          "claim_id": "C8",
+          "evidence_id": "handbook/finance/expenses.txt:11"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:39:53.986309+00:00"
+}

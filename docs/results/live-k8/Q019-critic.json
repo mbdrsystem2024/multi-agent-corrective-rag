@@ -1,0 +1,159 @@
+{
+  "id": "Q019",
+  "mode": "critic",
+  "status": "ok",
+  "result": {
+    "question": "Разрешается ли передавать коллегам учётные данные от компьютера GitLab или сторонних сервисов, используемых компанией?",
+    "mode": "critic",
+    "requirements": [
+      {
+        "text": "Правила передачи учетных данных от компьютера GitLab коллегам",
+        "query": "sharing credentials GitLab computer",
+        "id": "R1"
+      },
+      {
+        "text": "Правила передачи учетных данных от сторонних сервисов, используемых компанией, коллегам",
+        "query": "sharing credentials third-party services",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:12",
+        "text": "Prohibited system and network activities include, but are not limited to, the following:\nViolations of the rights of any person or company protected by copyright, trade secret, patent or other intellectual property, or similar laws or regulations.\nUnauthorized copying, distribution, or use of copyrighted material.\nExporting software, technical information, encryption software, or technology in violation of international or national export control laws.\nIntentional introduction of malicious programs into GitLab networks or any GitLab-managed computing device.\nIntentional misuse of any GitLab-managed computing device or GitLab networks (e.g. for cryptocurrency mining, botnet control, etc.).\nSharing your credentials for any GitLab-managed computer or 3rd party service that GitLab uses with others, or allowing use of your account or a GitLab-managed computer by others. This prohibition does not apply to single-sign-on or similar technologies, the use of which is approved.",
+        "section": "GitLab Internal Acceptable Use Policy / Unacceptable System and Network Activities",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 80,
+        "line_end": 87,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Запрещается передавать коллегам учетные данные от любого компьютера, управляемого GitLab, или стороннего сервиса, используемого компанией.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:12"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Запрещается позволять другим лицам использовать вашу учетную запись или компьютер, управляемый GitLab.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:12"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Запрет на передачу учетных данных не распространяется на использование технологий единого входа (single-sign-on) или аналогичных технологий, если их использование одобрено.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:12"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/acceptable-use-policy.txt:12"
+          ],
+          "reason": "The text explicitly prohibits sharing credentials for any GitLab-managed computer or 3rd party service used by GitLab."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/acceptable-use-policy.txt:12"
+          ],
+          "reason": "The text explicitly prohibits allowing others to use your account or a GitLab-managed computer."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/acceptable-use-policy.txt:12"
+          ],
+          "reason": "The text explicitly states that the prohibition on sharing credentials does not apply to approved single-sign-on or similar technologies."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "sharing credentials GitLab computer",
+          "sharing credentials third-party services"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:12"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 8546,
+      "output_tokens": 769,
+      "total_tokens": 9315,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 20.2920080999902
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 3,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "denominator": {
+      "answer_completeness": 3,
+      "faithfulness": 3,
+      "citation_precision": 3
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:12"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:12"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/acceptable-use-policy.txt:12"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:20:47.520560+00:00"
+}

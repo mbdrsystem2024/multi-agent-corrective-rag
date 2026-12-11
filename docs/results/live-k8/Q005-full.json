@@ -1,0 +1,433 @@
+{
+  "id": "Q005",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "К какому сроку сотрудники должны подавать отчёты о расходах и на какие даты приходятся окончания финансовых кварталов GitLab?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Установить крайний срок подачи сотрудниками отчетов о расходах.",
+        "query": "expense report submission deadline",
+        "id": "R1"
+      },
+      {
+        "text": "Определить даты окончания финансовых кварталов в GitLab.",
+        "query": "GitLab fiscal quarter end dates",
+        "id": "R2"
+      },
+      {
+        "text": "Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+        "query": "GitLab expense submission policy regional variations",
+        "id": "R3"
+      },
+      {
+        "text": "Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing.",
+        "query": "GitLab expense submission deadline payroll vs non-payroll expenses",
+        "id": "R4"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:72",
+        "text": "The expense needs to be submitted in the same month as the event or if not possible due to the timing of the event, the latest acceptable submission will be before the end of the fiscal quarter that the event took place.\nExpense Type / Navan Policy Category: Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation)\nClassification: FY26 Team Building Budget",
+        "section": "Global Travel and Expense Policy / Team Building",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 583,
+        "line_end": 586,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:82",
+        "text": "All Individual contractors or C2C, with exception of Nigeria will be reimbursed by iiPay by the 22nd of each month. All expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) by the 3rd of each month to be included in the current month payment. For contractors with C2C status, be sure to contact the Payroll team via Compass and submit a request under the Expenses -> General Expenses page of Compass if you need to set up a separate bank for your expense reimbursement.",
+        "section": "Global Travel and Expense Policy / Expense Submission Process for Business Travel",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 659,
+        "line_end": 659,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:3",
+        "text": "As a public company, GitLab has an obligation to act in the best interests of the corporation and its shareholders. This obligation is shared by all Team Members and is the basis of our global travel and expense policy as a public company; Team Members must be thoughtful in spending the company's money.\nUse best judgment to ensure that all travel is business critical and all expenses are deemed \"ordinary and necessary\". Team Members should consider conducting meetings via audio or video conferencing when appropriate.\nRead, understand and adhere to GitLab's Global Travel & Expense policy.\nTeam Members are also expected to inform their direct manager of all business trip plans prior to booking to ensure that the proposed trip is within their departmental budget. Team Members must receive Manager approval for any proposed business critical trips.\nSubmit all expenses timely. All Team Members should submit expenses by the end of the fiscal quarter in which the expense was incurred. GitLab's fiscal quarter end dates are January 31, April 30, July 31, October 31.",
+        "section": "Global Travel and Expense Policy / Team Members:",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 19,
+        "line_end": 23,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:79",
+        "text": "The list of locations under a PEO can be found on the payroll page.\nTeam Members must submit their expenses through Navan.\nAll expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 3rd of each month to ensure it is included in the current month's payroll.",
+        "section": "Global Travel and Expense Policy / PEO Locations",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 637,
+        "line_end": 639,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:38",
+        "text": "The mileage rate is based on your legal entity's mileage rates for the current year. These will be updated yearly for tax compliance.\nHowever, for the following entities (due to limited visibility online), the default rate is set at $.50/mile… so please update the rate on your mileage if needed to match your local compliance laws: GitLab IT BV, GitLab Korea and GitLab Japan.\nExpense Type / Navan Policy Category: Distance Driven",
+        "section": "Global Travel and Expense Policy / How Mileage Rates are Based",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 250,
+        "line_end": 253,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:80",
+        "text": "Team members hired in Italy under the Dirigente classification submit expenses via GitLab's expense system, Navan, but Papaya also requires their own template to process business expenses through payroll. Navan does not automatically pay out expenses for PEO workers, so manual submission to Papaya is required in addition to Navan.",
+        "section": "Global Travel and Expense Policy / Papaya Italy",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 643,
+        "line_end": 643,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:83",
+        "text": "The list of CXC countries can be found here.\nTeam Members must submit their expenses through Navan.\nAll expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 3rd of each month to ensure it is included in the current month's payroll.\nGitLab Payroll Team will send the approved expense amount to CXC EMEA Payroll to include with the monthly salary.\nTeam Members must include the approved expense amount on their monthly invoice as well.",
+        "section": "Global Travel and Expense Policy / CXC Global",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 663,
+        "line_end": 667,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Финансовые кварталы GitLab завершаются 31 января, 30 апреля, 31 июля и 31 октября.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:3"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:3"
+          ],
+          "reason": "The handbook explicitly states that all Team Members should submit expenses by the end of the fiscal quarter in which the expense was incurred."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:3"
+          ],
+          "reason": "The handbook explicitly lists the fiscal quarter end dates as January 31, April 30, July 31, and October 31."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:79",
+            "handbook/finance/expenses.txt:82",
+            "handbook/finance/expenses.txt:83"
+          ],
+          "reason": "The handbook specifies that for PEO locations, individual contractors (C2C), and CXC countries, expenses must be submitted and approved by the 3rd of each month for payroll inclusion."
+        },
+        {
+          "claim_id": "C4",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:80"
+          ],
+          "reason": "The handbook confirms that Dirigente-classified employees in Italy must use Navan and additionally submit a Papaya template for payroll processing."
+        },
+        {
+          "claim_id": "C5",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/finance/expenses.txt:72"
+          ],
+          "reason": "The handbook recommends same-month submission but sets the end of the fiscal quarter as the latest acceptable deadline."
+        }
+      ],
+      "conflicts": [
+        {
+          "types": [
+            "procedural_contradictions",
+            "conditional_contradictions"
+          ],
+          "requirement_ids": [
+            "R1",
+            "R3",
+            "R4"
+          ],
+          "claim_ids": [
+            "C1",
+            "C3"
+          ],
+          "evidence_ids": [
+            "handbook/finance/expenses.txt:3",
+            "handbook/finance/expenses.txt:79"
+          ],
+          "description": "General policy requires submission by the end of the fiscal quarter, while PEO employees are subject to a stricter deadline of the 3rd of each month for payroll processing.",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "types": [
+            "procedural_contradictions",
+            "conditional_contradictions"
+          ],
+          "requirement_ids": [
+            "R1",
+            "R3",
+            "R4"
+          ],
+          "claim_ids": [
+            "C1",
+            "C3"
+          ],
+          "evidence_ids": [
+            "handbook/finance/expenses.txt:72",
+            "handbook/finance/expenses.txt:82"
+          ],
+          "description": "There is a conflict between the general submission deadline (end of the fiscal quarter) and the specific deadline for contractors (3rd of each month).",
+          "resolved": false,
+          "resolution": ""
+        }
+      ]
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Установить крайний срок подачи сотрудниками отчетов о расходах. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+        "query": "expense report submission deadline — required evidence: Нужно найти подтверждение аспекта: Установить крайний срок подачи сотрудниками отчетов о расходах. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах."
+      },
+      {
+        "requirement_id": "R2",
+        "status": "partial",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:3"
+        ],
+        "missing": "Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab.",
+        "query": "GitLab fiscal quarter end dates — required evidence: Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab."
+      },
+      {
+        "requirement_id": "R3",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+        "query": "GitLab expense submission policy regional variations — required evidence: Нужно найти подтверждение аспекта: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule."
+      },
+      {
+        "requirement_id": "R4",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing.",
+        "query": "GitLab expense submission deadline payroll vs non-payroll expenses — required evidence: Нужно найти подтверждение аспекта: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing."
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "expense report submission deadline",
+          "GitLab fiscal quarter end dates"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:72",
+          "handbook/finance/expenses.txt:82",
+          "handbook/finance/expenses.txt:3"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The policy provides different deadlines for general employees (end of fiscal quarter) and specific contractor groups (3rd of each month). The response lacks a clear distinction of which deadline applies to which specific employment category to avoid ambiguity. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+            "query": "expense report submission deadline — required evidence: The policy provides different deadlines for general employees (end of fiscal quarter) and specific contractor groups (3rd of each month). The response lacks a clear distinction of which deadline applies to which specific employment category to avoid ambiguity. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+            "query": "GitLab expense submission policy regional variations"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "expense report submission deadline — required evidence: The policy provides different deadlines for general employees (end of fiscal quarter) and specific contractor groups (3rd of each month). The response lacks a clear distinction of which deadline applies to which specific employment category to avoid ambiguity. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+          "GitLab expense submission policy regional variations"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:79",
+          "handbook/finance/expenses.txt:38",
+          "handbook/finance/expenses.txt:80"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The general deadline is the end of the fiscal quarter, but specific groups (PEO employees, contractors) have a much stricter deadline of the 3rd of each month. The policy lacks a clear summary of which specific employee categories are subject to which deadline. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+            "query": "expense report submission deadline — required evidence: The general deadline is the end of the fiscal quarter, but specific groups (PEO employees, contractors) have a much stricter deadline of the 3rd of each month. The policy lacks a clear summary of which specific employee categories are subject to which deadline. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "partial",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:3"
+            ],
+            "missing": "Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab.",
+            "query": "GitLab fiscal quarter end dates — required evidence: Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "While some regional/contractual variations are mentioned (Italy, PEO, contractors), there is no comprehensive list or policy document clarifying if other regions or departments have unique submission deadlines beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+            "query": "GitLab expense submission policy regional variations — required evidence: While some regional/contractual variations are mentioned (Italy, PEO, contractors), there is no comprehensive list or policy document clarifying if other regions or departments have unique submission deadlines beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule."
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing.",
+            "query": "GitLab expense submission deadline payroll vs non-payroll expenses"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "queries": [
+          "expense report submission deadline — required evidence: The general deadline is the end of the fiscal quarter, but specific groups (PEO employees, contractors) have a much stricter deadline of the 3rd of each month. The policy lacks a clear summary of which specific employee categories are subject to which deadline. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+          "GitLab fiscal quarter end dates — required evidence: Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab.",
+          "GitLab expense submission policy regional variations — required evidence: While some regional/contractual variations are mentioned (Italy, PEO, contractors), there is no comprehensive list or policy document clarifying if other regions or departments have unique submission deadlines beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+          "GitLab expense submission deadline payroll vs non-payroll expenses"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:83"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Установить крайний срок подачи сотрудниками отчетов о расходах. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах.",
+            "query": "expense report submission deadline — required evidence: Нужно найти подтверждение аспекта: Установить крайний срок подачи сотрудниками отчетов о расходах. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить крайний срок подачи сотрудниками отчетов о расходах."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "partial",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:3"
+            ],
+            "missing": "Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab.",
+            "query": "GitLab fiscal quarter end dates — required evidence: Нужно найти подтверждение аспекта: Определить даты окончания финансовых кварталов в GitLab. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить даты окончания финансовых кварталов в GitLab."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule.",
+            "query": "GitLab expense submission policy regional variations — required evidence: Нужно найти подтверждение аспекта: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether there are specific submission deadlines for employees based in different regions or departments beyond the general fiscal quarter rule."
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing.",
+            "query": "GitLab expense submission deadline payroll vs non-payroll expenses — required evidence: Нужно найти подтверждение аспекта: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Clarification on whether the '3rd of the month' deadline for PEO/contractors applies to all expense types or only those requiring payroll processing."
+          }
+        ]
+      }
+    ],
+    "stop_reason": "budget",
+    "usage": {
+      "calls": 13,
+      "input_tokens": 48585,
+      "output_tokens": 4274,
+      "total_tokens": 52859,
+      "calls_with_usage": 13
+    },
+    "latency_seconds": 186.5408598999784
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 1,
+      "citation_precision": 1
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 1,
+      "citation_precision": 1
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/finance/expenses.txt:3"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:48:36.671016+00:00"
+}

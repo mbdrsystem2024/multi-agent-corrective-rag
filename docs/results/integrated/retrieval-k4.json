@@ -1,0 +1,664 @@
+{
+  "experiment": "retrieval_probe",
+  "k": 4,
+  "corpus": "fabf5e226ba8d5d93210384711b58852cac7e71bebda64b19bf59ab30fad66b2",
+  "chunks": 267,
+  "questions": 50,
+  "expected_document_found": 50,
+  "any_gold_quote_found": 47,
+  "all_gold_quotes_found": 45,
+  "gold_quotes_found": 61,
+  "gold_quotes_total": 67,
+  "rows": [
+    {
+      "id": "Q001",
+      "query": "reimbursement for an expense 100 days after purchase",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:10",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:28",
+        "handbook/finance/expenses.txt:19",
+        "handbook/finance/spending-company-money.txt:2"
+      ]
+    },
+    {
+      "id": "Q002",
+      "query": "personal email movies on a company MacBook acceptable use restrictions",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/spending-company-money.txt:2",
+        "handbook/people-group/acceptable-use-policy.txt:21",
+        "handbook/finance/expenses.txt:33",
+        "handbook/people-group/acceptable-use-policy.txt:3"
+      ]
+    },
+    {
+      "id": "Q003",
+      "query": "expense receipt requirements for US and non-US employees",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:36",
+        "handbook/finance/expenses.txt:7",
+        "handbook/finance/expenses.txt:10",
+        "handbook/finance/expenses.txt:34"
+      ]
+    },
+    {
+      "id": "Q004",
+      "query": "which system for a single item 5000 dollars and above",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:11",
+        "handbook/finance/expenses.txt:7",
+        "handbook/people-group/anti-harassment.txt:15",
+        "handbook/finance/expenses.txt:13"
+      ]
+    },
+    {
+      "id": "Q005",
+      "query": "expense submission deadline and fiscal quarter end dates",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:72",
+        "handbook/finance/expenses.txt:3",
+        "handbook/finance/expenses.txt:88",
+        "handbook/leadership/underperformance.txt:6"
+      ]
+    },
+    {
+      "id": "Q006",
+      "query": "100 dollar monitor reimbursement paid with 50 dollar gift card",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:10",
+        "handbook/finance/expenses.txt:56",
+        "handbook/finance/expenses.txt:60",
+        "handbook/finance/expenses.txt:7"
+      ]
+    },
+    {
+      "id": "Q007",
+      "query": "book business airfare outside Navan if cheaper alternative",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:18",
+        "handbook/finance/expenses.txt:45",
+        "handbook/people-group/anti-harassment.txt:5",
+        "handbook/finance/expenses.txt:19"
+      ]
+    },
+    {
+      "id": "Q008",
+      "query": "how many days in advance book domestic and international flights",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:21",
+        "handbook/finance/expenses.txt:19",
+        "handbook/finance/expenses.txt:22",
+        "handbook/finance/expenses.txt:45"
+      ]
+    },
+    {
+      "id": "Q009",
+      "query": "annual paid time off PTO limit approvals for more than 25 consecutive calendar days",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:2",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:35",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:3"
+      ]
+    },
+    {
+      "id": "Q010",
+      "query": "notice in business days for planned PTO of three days",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:39",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:2"
+      ]
+    },
+    {
+      "id": "Q011",
+      "query": "manager timing and explanation for requesting changes to planned PTO",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:3",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:2",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5"
+      ]
+    },
+    {
+      "id": "Q012",
+      "query": "carry unused public holidays to next calendar year",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:10",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:3",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:7",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:9"
+      ]
+    },
+    {
+      "id": "Q013",
+      "query": "number of paid sick days available and when eligibility begins",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:16",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:25",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:20",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:28"
+      ]
+    },
+    {
+      "id": "Q014",
+      "query": "three consecutive sick days procedure and doctor note",
+      "expected_file_found": true,
+      "gold_quotes_found": 3,
+      "gold_quotes_total": 3,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:19",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:17",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:26",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:27"
+      ]
+    },
+    {
+      "id": "Q015",
+      "query": "paid parental leave duration and number of periods",
+      "expected_file_found": true,
+      "gold_quotes_found": 0,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:9",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:29"
+      ]
+    },
+    {
+      "id": "Q016",
+      "query": "work emails and compensation document approvals during parental leave",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/leave-types.txt:4",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:10",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:34"
+      ]
+    },
+    {
+      "id": "Q017",
+      "query": "return to work at 50 percent after parental leave duration Workday",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/leave-types.txt:10",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:43"
+      ]
+    },
+    {
+      "id": "Q018",
+      "query": "support employee customer RED data on work laptop what to do after ticket closure",
+      "expected_file_found": true,
+      "gold_quotes_found": 3,
+      "gold_quotes_total": 3,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:7",
+        "handbook/people-group/acceptable-use-policy.txt:8",
+        "handbook/people-group/acceptable-use-policy.txt:20",
+        "handbook/finance/expenses.txt:65"
+      ]
+    },
+    {
+      "id": "Q019",
+      "query": "sharing GitLab computer credentials and third party accounts with colleagues",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:12",
+        "handbook/people-group/acceptable-use-policy.txt:21",
+        "handbook/people-group/acceptable-use-policy.txt:10",
+        "handbook/finance/expenses.txt:28"
+      ]
+    },
+    {
+      "id": "Q020",
+      "query": "report harassment without confronting harasser who investigates complaint",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/anti-harassment.txt:45",
+        "handbook/people-group/anti-harassment.txt:32",
+        "handbook/people-group/anti-harassment.txt:16",
+        "handbook/finance/expenses.txt:35"
+      ]
+    },
+    {
+      "id": "Q021",
+      "query": "manager frequency review team expenses and where to flag concerns",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:4",
+        "handbook/finance/expenses.txt:84",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:21",
+        "handbook/finance/expenses.txt:25"
+      ]
+    },
+    {
+      "id": "Q022",
+      "query": "working days to process expense reports that need AP Admin review",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:5",
+        "handbook/finance/expenses.txt:84",
+        "handbook/finance/expenses.txt:13",
+        "handbook/finance/expenses.txt:73"
+      ]
+    },
+    {
+      "id": "Q023",
+      "query": "Navan expense description field optional left blank consequences",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:8",
+        "handbook/finance/expenses.txt:42",
+        "handbook/finance/expenses.txt:81",
+        "handbook/people-group/acceptable-use-policy.txt:1"
+      ]
+    },
+    {
+      "id": "Q024",
+      "query": "monthly reimbursement limit and approval after limit reached",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:9",
+        "handbook/finance/expenses.txt:46",
+        "handbook/finance/expenses.txt:67",
+        "handbook/finance/expenses.txt:65"
+      ]
+    },
+    {
+      "id": "Q025",
+      "query": "submit expense for internet prepaid for one year",
+      "expected_file_found": true,
+      "gold_quotes_found": 0,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:41",
+        "handbook/finance/expenses.txt:62",
+        "handbook/finance/expenses.txt:63",
+        "handbook/finance/expenses.txt:55"
+      ]
+    },
+    {
+      "id": "Q026",
+      "query": "reimbursing work internet coworking during leave",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:48",
+        "handbook/finance/expenses.txt:62",
+        "handbook/finance/expenses.txt:10",
+        "handbook/finance/expenses.txt:49"
+      ]
+    },
+    {
+      "id": "Q027",
+      "query": "is redacting personal data from expense receipts allowed or mandatory",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:12",
+        "handbook/people-group/acceptable-use-policy.txt:8",
+        "handbook/people-group/acceptable-use-policy.txt:7",
+        "handbook/finance/expenses.txt:7"
+      ]
+    },
+    {
+      "id": "Q028",
+      "query": "who grants expense policy exceptions and escalation for additional input",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:13",
+        "handbook/people-group/acceptable-use-policy.txt:25",
+        "handbook/people-group/acceptable-use-policy.txt:8",
+        "handbook/people-group/anti-harassment.txt:33"
+      ]
+    },
+    {
+      "id": "Q029",
+      "query": "Navan trip purpose internal meeting without customers versus prospect meeting",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:15",
+        "handbook/people-group/acceptable-use-policy.txt:8",
+        "handbook/people-group/acceptable-use-policy.txt:15",
+        "handbook/finance/expenses.txt:90"
+      ]
+    },
+    {
+      "id": "Q030",
+      "query": "domestic flight six consecutive hours class upgrade allowed",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:21",
+        "handbook/finance/expenses.txt:22",
+        "handbook/finance/expenses.txt:20",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+      ]
+    },
+    {
+      "id": "Q031",
+      "query": "preferred first step to address underperformance",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:14",
+        "handbook/leadership/underperformance.txt:12",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:9",
+        "handbook/leadership/underperformance.txt:5"
+      ]
+    },
+    {
+      "id": "Q032",
+      "query": "support options for skill-based performance issues",
+      "expected_file_found": true,
+      "gold_quotes_found": 0,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:20",
+        "handbook/leadership/underperformance.txt:13",
+        "handbook/leadership/underperformance.txt:4",
+        "handbook/leadership/underperformance.txt:18"
+      ]
+    },
+    {
+      "id": "Q033",
+      "query": "who should a manager inform promptly about suspected underperformance",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:12",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:13",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:32",
+        "handbook/leadership/underperformance.txt:10"
+      ]
+    },
+    {
+      "id": "Q034",
+      "query": "document verbal performance coaching conversation and share record",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:14",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:2",
+        "handbook/leadership/underperformance.txt:9",
+        "handbook/leadership/underperformance.txt:13"
+      ]
+    },
+    {
+      "id": "Q035",
+      "query": "performance improvement plan written performance letter consult location statutory requirements",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:18",
+        "handbook/leadership/underperformance.txt:5",
+        "handbook/people-group/acceptable-use-policy.txt:24",
+        "handbook/leadership/underperformance.txt:16"
+      ]
+    },
+    {
+      "id": "Q036",
+      "query": "eligibility for internal transfer during underperformance remediation",
+      "expected_file_found": true,
+      "gold_quotes_found": 3,
+      "gold_quotes_total": 3,
+      "evidence_ids": [
+        "handbook/leadership/underperformance.txt:19",
+        "handbook/leadership/underperformance.txt:5",
+        "handbook/finance/spending-company-money.txt:2",
+        "handbook/people-group/acceptable-use-policy.txt:5"
+      ]
+    },
+    {
+      "id": "Q037",
+      "query": "knowingly submit personal purchases outside expense policy reimbursement",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/finance/spending-company-money.txt:2",
+        "handbook/finance/expenses.txt:10",
+        "handbook/finance/spending-company-money.txt:4",
+        "handbook/finance/expenses.txt:18"
+      ]
+    },
+    {
+      "id": "Q038",
+      "query": "groups covered by Code of Business Conduct and Ethics",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/legal/gitlab-code-of-business-conduct-and-ethics.txt:1",
+        "handbook/people-group/acceptable-use-policy.txt:27",
+        "handbook/finance/spending-company-money.txt:2",
+        "handbook/people-group/anti-harassment.txt:5"
+      ]
+    },
+    {
+      "id": "Q039",
+      "query": "device evidence required by IT Ops before onboarding completion",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:4",
+        "handbook/people-group/anti-harassment.txt:5",
+        "handbook/finance/expenses.txt:12",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+      ]
+    },
+    {
+      "id": "Q040",
+      "query": "Jamf setup company procured Macs versus employee purchased expensed Mac first day",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:4",
+        "handbook/people-group/anti-harassment.txt:28",
+        "handbook/people-group/anti-harassment.txt:4",
+        "handbook/finance/expenses.txt:12"
+      ]
+    },
+    {
+      "id": "Q041",
+      "query": "forward confidential business messages to personal email automatic forwarding",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:15",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:16",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:22",
+        "handbook/people-group/anti-harassment.txt:20"
+      ]
+    },
+    {
+      "id": "Q042",
+      "query": "return GitLab owned computing assets separation and request during employment",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:16",
+        "handbook/people-group/acceptable-use-policy.txt:26",
+        "handbook/people-group/acceptable-use-policy.txt:6",
+        "handbook/people-group/acceptable-use-policy.txt:5"
+      ]
+    },
+    {
+      "id": "Q043",
+      "query": "hosted screenshot sharing tools approval and storage location",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/acceptable-use-policy.txt:14",
+        "handbook/people-group/acceptable-use-policy.txt:20",
+        "handbook/people-group/acceptable-use-policy.txt:21",
+        "handbook/leadership/underperformance.txt:18"
+      ]
+    },
+    {
+      "id": "Q044",
+      "query": "written harassment complaint account required fields confidentiality",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/finance/expenses.txt:42",
+        "handbook/people-group/anti-harassment.txt:32",
+        "handbook/people-group/anti-harassment.txt:44",
+        "handbook/people-group/anti-harassment.txt:16"
+      ]
+    },
+    {
+      "id": "Q045",
+      "query": "manager immediate harassment escalation prevent retaliation during and after investigation",
+      "expected_file_found": true,
+      "gold_quotes_found": 2,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/anti-harassment.txt:17",
+        "handbook/people-group/anti-harassment.txt:13",
+        "handbook/people-group/anti-harassment.txt:20",
+        "handbook/people-group/anti-harassment.txt:23"
+      ]
+    },
+    {
+      "id": "Q046",
+      "query": "automatic system emails during parental leave require action",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/leave-types.txt:4",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:10",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5"
+      ]
+    },
+    {
+      "id": "Q047",
+      "query": "parental leave overlaps four scheduled Family and Friends Days extension",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:35",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:3",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:16",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:5"
+      ]
+    },
+    {
+      "id": "Q048",
+      "query": "paid emergency leave eligibility first day and qualifying situations",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/leave-types.txt:12",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:13",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:22",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+      ]
+    },
+    {
+      "id": "Q049",
+      "query": "six days sick leave of absence USA submit request Tilt Okta",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 2,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:18",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:20",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:26",
+        "handbook/people-group/time-off-and-absence/leave-types.txt:21"
+      ]
+    },
+    {
+      "id": "Q050",
+      "query": "partial public holiday half day Workday",
+      "expected_file_found": true,
+      "gold_quotes_found": 1,
+      "gold_quotes_total": 1,
+      "evidence_ids": [
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:11",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:8",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:9",
+        "handbook/people-group/time-off-and-absence/time-off-types.txt:12"
+      ]
+    }
+  ]
+}

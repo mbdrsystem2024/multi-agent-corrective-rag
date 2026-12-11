@@ -1,0 +1,551 @@
+{
+  "id": "Q020",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "Куда может обратиться человек, столкнувшийся с харассментом в GitLab, если не хочет разговаривать с нарушителем напрямую, и кто затем проводит расследование?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+        "query": "harassment reporting channels",
+        "id": "R1"
+      },
+      {
+        "text": "Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+        "query": "harassment investigation process",
+        "id": "R2"
+      },
+      {
+        "text": "The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+        "query": "GitLab harassment investigation appeal process",
+        "id": "R3"
+      },
+      {
+        "text": "Specific protections or support mechanisms for the complainant during the investigation period.",
+        "query": "GitLab harassment complainant support during investigation",
+        "id": "R4"
+      },
+      {
+        "text": "The policy does not explicitly define the specific communication methods or confidentiality guarantees provided to the complainant during the active investigation phase beyond general statements.",
+        "query": "GitLab harassment investigation complainant communication and confidentiality",
+        "id": "R5"
+      },
+      {
+        "text": "The policy does not explicitly define the criteria for selecting an independent third party versus an internal investigator.",
+        "query": "GitLab harassment investigation criteria for external third party",
+        "id": "R6"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/anti-harassment.txt:16",
+        "text": "1. Any individual who believes they have been the target of harassment of any kind is encouraged to immediately and directly address the harasser, letting them know that their behavior is unwelcome, offensive, and must stop immediately.\n1. If they do not wish to address the harasser directly or the behavior doesn't cease, they should report the misconduct to the Chief People Officer, Team Member Relations or a People Business Partner.\n1. Once reported, an impartial investigation will be conducted by a People Business Partner or by an independent third party, depending on the severity and circumstances of the complaint.\n1. Individual(s) reporting an incident or pattern of behavior will be asked to provide a written account, including any action(s) causing concern, the dates and times such actions occurred, and the names of anyone involved, including the participants and witnesses. All complaints or concerns of alleged harassment or discrimination will be taken seriously and handled confidentially.",
+        "section": "Anti-Harassment Policy / Reporting Alleged Harassment",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 91,
+        "line_end": 94,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:37",
+        "text": "1. If you decide that it would not be appropriate for the Company to deal with your complaint under the informal procedure, or having done so you are not satisfied with the outcome, you should proceed to the Formal Procedure.\nFormal procedure\n1. To begin with, you should make a formal complaint in writing via Lighthouse, giving concrete examples of the alleged bullying, harassment and/or sexual harassment, the dates of any such incidents and details of witnesses, where possible. You may make your complaint anonymously if you wish.\n1. The alleged perpetrator(s) will then be notified in writing that an allegation of bullying, harassment and/or sexual harassment has been made against them. A meeting will be arranged at which the alleged perpetrator(s) will be told that they will be given a fair opportunity to respond to each and every allegation of bullying, harassment and/or sexual harassment and they will be given a copy of your written complaint together with a copy of this policy.\n1. A copy of this policy will also be provided to the complainant.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 266,
+        "line_end": 272,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:19",
+        "text": "The Chief People Officer and People Business Partners are responsible for:\n1. Ensuring that any individual filing a complaint and any accused individual(s) are made aware of the seriousness of misconduct.\n1. Explaining GitLab's no tolerance harassment policy and investigation procedures to all individuals included in a complaint.\n1. Arranging for an immediate investigation of alleged misconduct and the preparation of a written report summarizing the results of the investigation and making recommendations for remediation to designated company officials.\n1. Notifying appropriate authorities (police, FBI, country specific bureaus) when criminal activities are alleged.\n1. Exploring informal means of resolving potential harassment if a written (formal) complaint is not made when verbal allegations are shared.\nClassification of disciplinary action",
+        "section": "Anti-Harassment Policy / The Role of People Business Partners",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 119,
+        "line_end": 127,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:38",
+        "text": "1. One or more designated members of the People Group (the Designated Person) will be responsible for carrying out an initial investigation into your complaint. The investigator may agree on terms of reference of the investigation with both you and the alleged perpetrator(s) in advance, and you and the alleged perpetrator(s) will be notified of the likely timescale for completion. This initial meeting will take place as soon as reasonably practicable following receipt of your complaint. If the Company considers it appropriate to do so, the Company reserves the right, at its discretion, to appoint or engage an external third party to conduct the investigation.\n1. Where the allegations made are of a severe nature, the Company reserves the right to suspend the alleged perpetrator(s) on full pay pending an investigation.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 273,
+        "line_end": 274,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:23",
+        "text": "1. After the investigation, the conclusion and a proposal for appropriate measures will be handed over to the responsible person within GitLab.\n1. GitLab will take the appropriate measures.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 179,
+        "line_end": 180,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:35",
+        "text": "The Company is aware of and recognises the effect that bullying, harassment and sexual harassment can have on its team members.\n\"Contact Person\" – Team Member Relations: teammemberrelations@gitlab.com\n\"Designated Person\" - For each formal complaint that is reported through Lighthouse, a Designated Person will be appointed by the Company to deal with the specific issue.",
+        "section": "Anti-Harassment Policy / Complaint Procedure and Contacts",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 257,
+        "line_end": 260,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:22",
+        "text": "If attempts to resolve the problem in an informal manner prove insufficient or if these attempts were refused or proved to be ineffective, the victim may follow the procedure below:\n1. Write a formal complaint and send it to the Chief People Officer or the People Business Partner. When the Chief People Officer or the People Business Partner receives the complaint, they must immediately handle the written complaint.\n1. The Chief People Officer or the People Business Partner shall ensure that the complaint is included in a dated document within a reasonable period of time, and includes the statements of the victim and any witnesses, as well as the outcome of any mediation.\n1. The victim and the witnesses receive a copy of their statement.\n1. A copy of the complaint will immediately be handed over to the responsible person within GitLab.\n1. After submission of the complaint to the responsible person within GitLab, an investigation will be initiated. This investigation may be conducted by a third (independent) party, depending on the complaint itself.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 172,
+        "line_end": 178,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:33",
+        "text": "1. Employees will be kept informed of the general progress of the investigation and the outcome of any disciplinary proceeding.\n1. If, following investigation, the complaint is upheld, appropriate disciplinary proceedings will be brought against the alleged harasser up to and including dismissal for gross misconduct. GitLab will work to prevent recurrence of the behavior.\n1. If, following investigation, the complaint is not upheld, then the company will support both the employee and the alleged harasser in rebuilding their working relationship and may consider making arrangements to avoid the employee and the alleged harasser working together.\n1. Where the employee is unhappy with the outcome of the formal investigation, they have the right to appeal against the outcome if they can demonstrate why they believe a particular aspect of the investigation has materially affected the outcome. Appeals must be submitted within 10 working days of receiving the outcome of the complaint.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 247,
+        "line_end": 250,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:34",
+        "text": "1. If an appeal is submitted, the People Business Partner will arrange a meeting to take place with the appeal chair within a reasonable time period. The appeal chair's decision will be final and there is no further right of appeal. The appeal chair will be independent of the investigation.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 251,
+        "line_end": 251,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:41",
+        "text": "1. Either party may appeal the findings of an investigation under this procedure by submitting, in writing, within 5 working days of the Company's decision in respect of the complaint outlining the reasons for the appeal. The appeal will be heard on the points raised and will not involve reinvestigation of the complaint.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 280,
+        "line_end": 280,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:13",
+        "text": "Retaliation of any sort for filing a claim of harassment will not be tolerated. If you believe you have been retaliated against, please contact the Chief People Officer, Team Member Relations or a People Business Partner to initiate an investigation.\nSpeaking up during a public situation\nIf someone messes up, people are encouraged to speak up publicly and within the moment, in order to let that person and others know that what happened was not inclusive behavior.\nThis makes for a situation from which all parties can learn, and is one which promotes understanding. Additionally it makes it possible for that person to de-escalate the situation by correcting themselves and apologizing.\nThis does not ensure there will be no consequences. However, it will greatly reduce the chance of escalation and has the potential to help a situation become comfortable and inclusive again.",
+        "section": "Anti-Harassment Policy / Retaliation",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 64,
+        "line_end": 72,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:17",
+        "text": "If managers become aware of misconduct, they must deal with any allegations expeditiously, seriously, confidentially, and fairly, whether or not there has been a written or formal complaint made to People Business partner. Informed managers are expected to:\n1. Take all complaints or concerns of alleged harassment seriously no matter how minor or who is involved.\n1. Ensure that any form of harassment or misconduct is immediately reported to People Business Partner.\n1. Take appropriate action to prevent retaliation, or the alleged misconduct from recurring, during and after an investigation.\nManagers who knowingly allow or tolerate any form of harassment or retaliation, including the failure to immediately report such misconduct to People Business Partner, are in violation of this policy and subject to disciplinary action, including termination.",
+        "section": "Anti-Harassment Policy / The Role of Managers",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 98,
+        "line_end": 104,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:32",
+        "text": "1. Once reported, a formal investigation will be conducted impartially by People Business Partner or by an independent third party, depending on the severity and circumstances of the complaint. Individual(s) reporting an incident or pattern of behavior will be asked to provide a written account of any action(s) causing concern, dates and times such actions occurred, and names of anyone involved, including participants and witnesses. All complaints or concerns of alleged harassment or discrimination will be taken seriously and handled promptly, sensitively and confidentially.\n1. Wherever possible the Company will try to ensure that the employee and the alleged harasser are not required to work together while the complaint is being investigated. This may involve the alleged harasser being suspended or transferred to another work area. In very serious cases, a criminal offence may have been committed and the employee may wish to report the matter to the police/authorities.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 245,
+        "line_end": 246,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:39",
+        "text": "1. The investigator will meet you, the alleged perpetrator(s) and any witnesses or other relevant persons on an individual basis to gather information surrounding the allegation. You and the alleged perpetrator(s) may be accompanied to such meeting by a colleague. The Company reserves the right to refuse your chosen representative attendance at the meeting where appropriate. You will be given the opportunity to change your chosen representative.\n1. Every effort will be made to carry out and complete the investigation as quickly as possible and preferably within the agreed timeframe. Once the investigation is complete, the investigator will present a written report to management. Both the complainant and the alleged perpetrator(s) will be informed in writing of the investigator's report and both parties will be given the opportunity to comment on the report before any action is decided on by the Company.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 275,
+        "line_end": 276,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:32"
+          ],
+          "reason": "The text explicitly states that the company will try to ensure the employee and alleged harasser do not work together, including suspension or transfer."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:41"
+          ],
+          "reason": "The Informal Procedure section explicitly mentions a 5-working-day deadline for appeals."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:39"
+          ],
+          "reason": "The text confirms the investigator meets with the complainant, perpetrator, and witnesses individually."
+        },
+        {
+          "claim_id": "C4",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:39"
+          ],
+          "reason": "The text confirms the right to be accompanied by a colleague and the company's right to refuse a specific representative."
+        },
+        {
+          "claim_id": "C5",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:39"
+          ],
+          "reason": "The text confirms the investigator presents a report to management and both parties are informed and given a chance to comment."
+        }
+      ],
+      "conflicts": [
+        {
+          "types": [
+            "quantitative_contradictions"
+          ],
+          "requirement_ids": [
+            "R3"
+          ],
+          "claim_ids": [
+            "C2"
+          ],
+          "evidence_ids": [
+            "handbook/people-group/anti-harassment.txt:33",
+            "handbook/people-group/anti-harassment.txt:41"
+          ],
+          "description": "Conflict regarding the appeal deadline: 10 working days (evidence 33) versus 5 working days (evidence 41).",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "types": [
+            "procedural_contradictions",
+            "role_contradictions"
+          ],
+          "requirement_ids": [
+            "R2"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [
+            "handbook/people-group/anti-harassment.txt:16",
+            "handbook/people-group/anti-harassment.txt:38"
+          ],
+          "description": "Conflict regarding who conducts the investigation: People Business Partner/CPO (evidence 16) versus a 'Designated Person' from the People Group (evidence 38).",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "types": [
+            "procedural_contradictions",
+            "role_contradictions"
+          ],
+          "requirement_ids": [
+            "R2",
+            "R1",
+            "R4"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [
+            "handbook/people-group/anti-harassment.txt:16",
+            "handbook/people-group/anti-harassment.txt:38",
+            "handbook/people-group/anti-harassment.txt:19"
+          ],
+          "description": "There is a procedural overlap regarding who conducts the investigation. C3/C5 identify the People Business Partner (or CPO) as the investigator/organizer, while C4 introduces a 'Designated Person' from the People Group as the primary investigator for the formal procedure. The documents do not explicitly resolve whether these roles are synonymous or distinct in the context of different procedures.",
+          "resolved": false,
+          "resolution": ""
+        }
+      ]
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+        "query": "harassment reporting channels — required evidence: Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен."
+      },
+      {
+        "requirement_id": "R2",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "The documentation contains conflicting information regarding the specific role or title of the investigator (People Business Partner vs. Designated Person) and does not clarify if these roles are synonymous or distinct across different procedures. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+        "query": "harassment investigation process — required evidence: The documentation contains conflicting information regarding the specific role or title of the investigator (People Business Partner vs. Designated Person) and does not clarify if these roles are synonymous or distinct across different procedures. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab."
+      },
+      {
+        "requirement_id": "R3",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "There is a direct contradiction in the appeal deadline (10 working days vs. 5 working days) between different sections of the policy, and no resolution is provided. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+        "query": "GitLab harassment investigation appeal process — required evidence: There is a direct contradiction in the appeal deadline (10 working days vs. 5 working days) between different sections of the policy, and no resolution is provided. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results."
+      },
+      {
+        "requirement_id": "R4",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period.",
+        "query": "GitLab harassment complainant support during investigation — required evidence: Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period."
+      },
+      {
+        "requirement_id": "R5",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "The policy provides general statements about confidentiality but lacks specific details on communication methods or formal guarantees provided to the complainant during the active investigation phase.",
+        "query": "GitLab harassment investigation complainant communication confidentiality policy"
+      },
+      {
+        "requirement_id": "R6",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти доказательство для аспекта: The policy does not explicitly define the criteria for selecting an independent third party versus an internal investigator.",
+        "query": "GitLab harassment investigation criteria for external third party"
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "harassment reporting channels",
+          "harassment investigation process"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:16",
+          "handbook/people-group/anti-harassment.txt:37",
+          "handbook/people-group/anti-harassment.txt:19",
+          "handbook/people-group/anti-harassment.txt:38",
+          "handbook/people-group/anti-harassment.txt:23"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "partial",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/anti-harassment.txt:16",
+              "handbook/people-group/anti-harassment.txt:37"
+            ],
+            "missing": "Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+            "query": "harassment reporting channels — required evidence: Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The documentation provides conflicting or overlapping information regarding the specific roles (People Business Partner vs. Designated Person) and the exact procedural distinction between informal and formal investigation assignments. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+            "query": "harassment investigation process — required evidence: The documentation provides conflicting or overlapping information regarding the specific roles (People Business Partner vs. Designated Person) and the exact procedural distinction between informal and formal investigation assignments. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+            "query": "GitLab harassment investigation appeal process"
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Specific protections or support mechanisms for the complainant during the investigation period.",
+            "query": "GitLab harassment complainant support during investigation"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "harassment reporting channels — required evidence: Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+          "harassment investigation process — required evidence: The documentation provides conflicting or overlapping information regarding the specific roles (People Business Partner vs. Designated Person) and the exact procedural distinction between informal and formal investigation assignments. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+          "GitLab harassment investigation appeal process",
+          "GitLab harassment complainant support during investigation"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:35",
+          "handbook/people-group/anti-harassment.txt:22",
+          "handbook/people-group/anti-harassment.txt:33",
+          "handbook/people-group/anti-harassment.txt:34",
+          "handbook/people-group/anti-harassment.txt:41",
+          "handbook/people-group/anti-harassment.txt:13",
+          "handbook/people-group/anti-harassment.txt:17"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+            "query": "harassment reporting channels — required evidence: Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The documentation contains conflicting information regarding whether the investigation is conducted by a 'Designated Person', a 'People Business Partner', or an 'independent third party', and does not clarify the hierarchy or specific criteria for assigning these roles. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+            "query": "harassment investigation process — required evidence: The documentation contains conflicting information regarding whether the investigation is conducted by a 'Designated Person', a 'People Business Partner', or an 'independent third party', and does not clarify the hierarchy or specific criteria for assigning these roles. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "There is a direct contradiction in the appeal deadline (5 vs 10 working days) between different sections of the policy, making the procedure ambiguous. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+            "query": "GitLab harassment investigation appeal process — required evidence: There is a direct contradiction in the appeal deadline (5 vs 10 working days) between different sections of the policy, making the procedure ambiguous. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results."
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period.",
+            "query": "GitLab harassment complainant support during investigation — required evidence: Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period."
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: The policy does not explicitly define the specific communication methods or confidentiality guarantees provided to the complainant during the active investigation phase beyond general statements.",
+            "query": "GitLab harassment investigation complainant communication and confidentiality"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "queries": [
+          "harassment investigation process — required evidence: The documentation contains conflicting information regarding whether the investigation is conducted by a 'Designated Person', a 'People Business Partner', or an 'independent third party', and does not clarify the hierarchy or specific criteria for assigning these roles. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+          "GitLab harassment investigation appeal process — required evidence: There is a direct contradiction in the appeal deadline (5 vs 10 working days) between different sections of the policy, making the procedure ambiguous. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+          "GitLab harassment complainant support during investigation — required evidence: Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period.",
+          "GitLab harassment investigation complainant communication and confidentiality"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:32",
+          "handbook/people-group/anti-harassment.txt:39"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+            "query": "harassment reporting channels — required evidence: Нужно найти подтверждение аспекта: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен."
+          },
+          {
+            "requirement_id": "R2",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The documentation contains conflicting information regarding the specific role or title of the investigator (People Business Partner vs. Designated Person) and does not clarify if these roles are synonymous or distinct across different procedures. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+            "query": "harassment investigation process — required evidence: The documentation contains conflicting information regarding the specific role or title of the investigator (People Business Partner vs. Designated Person) and does not clarify if these roles are synonymous or distinct across different procedures. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab."
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "There is a direct contradiction in the appeal deadline (10 working days vs. 5 working days) between different sections of the policy, and no resolution is provided. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results.",
+            "query": "GitLab harassment investigation appeal process — required evidence: There is a direct contradiction in the appeal deadline (10 working days vs. 5 working days) between different sections of the policy, and no resolution is provided. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: The process for appealing the outcome of an investigation if the complainant is dissatisfied with the results."
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period.",
+            "query": "GitLab harassment complainant support during investigation — required evidence: Нужно найти подтверждение аспекта: Specific protections or support mechanisms for the complainant during the investigation period. Правило приоритета, смена редакции или применимое исключение для разрешения конфликта по аспекту: Specific protections or support mechanisms for the complainant during the investigation period."
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The policy provides general statements about confidentiality but lacks specific details on communication methods or formal guarantees provided to the complainant during the active investigation phase.",
+            "query": "GitLab harassment investigation complainant communication confidentiality policy"
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: The policy does not explicitly define the criteria for selecting an independent third party versus an internal investigator.",
+            "query": "GitLab harassment investigation criteria for external third party"
+          }
+        ]
+      }
+    ],
+    "stop_reason": "budget",
+    "usage": {
+      "calls": 13,
+      "input_tokens": 74061,
+      "output_tokens": 7032,
+      "total_tokens": 81093,
+      "calls_with_usage": 13
+    },
+    "latency_seconds": 76.08030380000127
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 0,
+      "faithfulness": 0,
+      "citation_precision": 0
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 0,
+      "citation_precision": 0
+    },
+    "judgement": null
+  },
+  "recorded_at_utc": "2026-12-11T15:22:03.605806+00:00"
+}
