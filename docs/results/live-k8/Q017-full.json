@@ -1,0 +1,364 @@
+{
+  "id": "Q017",
+  "mode": "full",
+  "status": "ok",
+  "result": {
+    "question": "Как устроен возврат к работе с нагрузкой 50% после родительского отпуска: сколько он обычно длится и нужно ли оформлять его в Workday?",
+    "mode": "full",
+    "requirements": [
+      {
+        "text": "Определить стандартную продолжительность периода возврата к работе с нагрузкой 50% после родительского отпуска.",
+        "query": "parental leave phased return duration",
+        "id": "R1"
+      },
+      {
+        "text": "Уточнить необходимость оформления возврата к работе с нагрузкой 50% после родительского отпуска в системе Workday.",
+        "query": "phased return to work Workday process",
+        "id": "R2"
+      },
+      {
+        "text": "Eligibility criteria or specific conditions for accessing the 50% return program.",
+        "query": "GitLab parental leave 50% return eligibility requirements",
+        "id": "R3"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:10",
+        "text": "It’s important to acknowledge that returning to work after Parental Leave can be difficult. Even with smooth reentries, life and work interplay differently when one adds another member to their family. Everyone transitions differently, and the impact on an individual varies depending on role, as well as a litany of personal factors.\nAbout a week before your expected return, the Absence Management team will send you a welcome back email which will share resources and ask you to confirm your return to work date. Please respond by confirming the date you will return.\nMore Return-to-work Resources shared here.\nReturning to Work at 50% Capacity\nReturning to work after parental leave can be challenging as you balance new family responsibilities while reintegrating into a workplace that has evolved during your absence.\nTo support this transition, GitLab offers team members the option to return at 50% capacity. This program is not tracked in Workday and does not require the Absence Management team’s review or approval. To utilize this benefit:",
+        "section": "Leave Types / Returning to Work",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 64,
+        "line_end": 74,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:11",
+        "text": "Discuss with your manager before starting leave or a few weeks prior to returning\nWork together to determine a schedule that works for both you and your team\nThe standard guideline is two to four weeks at reduced capacity, though this can be adjusted based on individual needs\nThe 50% figure is flexible, and doesn’t always have to equate to working hours. Some options to consider would be:\nAdjusting the workload so you’re slowly ramping back up to a full plate - this won’t look the same for everyone - some team members may prefer to ramp up more quickly\nAdjust the working days/hours so instead of working 5-8hrs days it could be 4-10hrs, or you work really early in the morning/late in the evening\nSlowly increase the number of working days each week (i.e. 2 days the first week, 3 days the second, etc.)\nThis transition period gives you space to adjust to your new normal without the pressure of a full workload, allowing time to resolve any unexpected childcare challenges or other family adjustments.",
+        "section": "Leave Types / Returning to Work",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 76,
+        "line_end": 84,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Программа возврата к работе с нагрузкой 50% после родительского отпуска не требует оформления в системе Workday.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Возврат к работе с нагрузкой 50% не требует проверки или одобрения со стороны команды Absence Management.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Стандартный ориентир для периода возврата к работе с пониженной нагрузкой составляет две–четыре недели.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Срок возврата к работе с пониженной нагрузкой может быть скорректирован в зависимости от индивидуальных потребностей сотрудника.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "id": "C4"
+      },
+      {
+        "text": "Для использования программы возврата к работе с нагрузкой 50% необходимо обсудить график с руководителем до начала отпуска или за несколько недель до возвращения.",
+        "requirement_ids": [
+          "R3"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "id": "C5"
+      },
+      {
+        "text": "Показатель нагрузки 50% является гибким и может быть реализован через изменение количества рабочих дней, часов или постепенное увеличение объема задач.",
+        "requirement_ids": [
+          "R3"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "id": "C6"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+          ],
+          "reason": "The text explicitly states that the program is not tracked in Workday."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+          ],
+          "reason": "The text explicitly states that the program does not require the Absence Management team’s review or approval."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+          ],
+          "reason": "The text defines the standard guideline for the reduced capacity period as two to four weeks."
+        },
+        {
+          "claim_id": "C4",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+          ],
+          "reason": "The text confirms that the standard guideline can be adjusted based on individual needs."
+        },
+        {
+          "claim_id": "C5",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+          ],
+          "reason": "The text instructs team members to discuss the schedule with their manager before starting leave or a few weeks prior to returning."
+        },
+        {
+          "claim_id": "C6",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+          ],
+          "reason": "The text confirms the 50% figure is flexible and provides examples of how it can be implemented through workload adjustment, hours, or days."
+        }
+      ],
+      "conflicts": []
+    },
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R3",
+        "status": "full",
+        "claim_ids": [
+          "C5",
+          "C6"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "parental leave phased return duration",
+          "phased return to work Workday process"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The provided evidence does not specify the duration of the 50% capacity return program.",
+            "query": "GitLab parental leave 50% capacity return duration period"
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Eligibility criteria or specific conditions for accessing the 50% return program.",
+            "query": "GitLab parental leave 50% return eligibility requirements"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "GitLab parental leave 50% capacity return duration period",
+          "GitLab parental leave 50% return eligibility requirements"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C3",
+              "C4"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C5",
+              "C6"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 9,
+      "input_tokens": 25291,
+      "output_tokens": 2182,
+      "total_tokens": 27473,
+      "calls_with_usage": 9
+    },
+    "latency_seconds": 44.95364829999744
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 4,
+      "faithfulness": 6,
+      "citation_precision": 6
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 6,
+      "citation_precision": 6
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        },
+        {
+          "claim_id": "C4",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        },
+        {
+          "claim_id": "C5",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        },
+        {
+          "claim_id": "C6",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:11"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:17:20.814049+00:00"
+}

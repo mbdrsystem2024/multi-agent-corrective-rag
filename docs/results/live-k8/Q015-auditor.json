@@ -1,0 +1,159 @@
+{
+  "id": "Q015",
+  "mode": "auditor",
+  "status": "error",
+  "error": "Ошибка выполнения (ConnectError).",
+  "result": {
+    "question": "Сколько длится оплачиваемый родительский отпуск GitLab и можно ли разделить его на части?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Определить общую продолжительность оплачиваемого родительского отпуска в GitLab.",
+        "query": "paid parental leave duration",
+        "id": "R1"
+      },
+      {
+        "text": "Выяснить, разрешено ли разделять оплачиваемый родительский отпуск на части.",
+        "query": "split parental leave into parts",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+        "text": "GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your country/state Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).",
+        "section": "Leave Types / GitLab Parental Leave",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 5,
+        "line_end": 5,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:2",
+        "text": "GitLab's Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth, adoption, fostering, or surrogacy (intended parent) while working at GitLab. This benefit is available from your first day of employment, provided your child was born, newly adopted, newly placed in your foster care, or born via surrogacy during your employment at GitLab.\nGitLab provides 16 weeks of paid Parental Leave, which must be used prior to the child's first birthday, the first anniversary of the adoption, the first anniversary of the foster placement, or the first anniversary of the birth (for surrogacy). Team members are encouraged to decide for themselves how much time they'd like to take, but there are some parameters to keep in mind when planning your leave:\nWe encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request.",
+        "section": "Leave Types / Eligibility, Entitlement and Planning Your Leave",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 9,
+        "line_end": 13,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:3",
+        "text": "You may take your Parental Leave all at once or split it into up to three segments. Read more here about how you should communicate and prepare for planned time away.\nWhen calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.\nIf your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.\nFAQ: What happens with public holidays while I'm on Parental Leave?\nGitLab’s Public Holiday policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.\nCoverage planning: We expect all team members taking parental leave to work with their manager to develop a strong coverage plan before they start their leave (when possible). If you would like support with coverage planning - or other career and transition support - check out Parentaly.",
+        "section": "Leave Types / Eligibility, Entitlement and Planning Your Leave",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 14,
+        "line_end": 19,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "GitLab предоставляет 16 недель оплачиваемого родительского отпуска.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:2"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Сотрудники могут использовать родительский отпуск целиком или разделить его максимум на три части.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:2"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "paid parental leave duration",
+          "split parental leave into parts"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:2",
+          "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:1",
+              "handbook/people-group/time-off-and-absence/leave-types.txt:2"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/leave-types.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 11819,
+      "output_tokens": 605,
+      "total_tokens": 12424,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 16.51663460000418
+  },
+  "recorded_at_utc": "2026-12-11T17:53:24.300731+00:00"
+}

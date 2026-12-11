@@ -1,0 +1,8 @@
+{
+  "id": "Q001",
+  "mode": "standard",
+  "status": "error",
+  "error": "Сетевое соединение с Gemini недоступно.",
+  "result": null,
+  "recorded_at_utc": "2026-12-11T13:19:15.581914+00:00"
+}

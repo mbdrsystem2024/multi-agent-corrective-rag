@@ -1,0 +1,228 @@
+{
+  "id": "Q014",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Что должен сделать сотрудник GitLab при больничном на три последовательных дня и нужна ли справка от врача?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Действия сотрудника GitLab при больничном продолжительностью три последовательных дня.",
+        "query": "sick leave procedure three consecutive days",
+        "id": "R1"
+      },
+      {
+        "text": "Необходимость предоставления справки от врача при больничном продолжительностью три последовательных дня.",
+        "query": "medical certificate requirement sick leave three days",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17",
+        "text": "Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.\nFor Sick Absences 1-5 Consecutive Days\n1. Notify your manager of your absence. Please note that you do not need to disclose any medical information (more information on communicating illness-related absence below).\n1. Enter the time away in Workday by selecting the label \"Out Sick\"\n1. Your sick time will automatically update in Time Off by Deel\n1. If your absence is less than 6 consecutive days, then you do not need to provide a sick note (unless your statutory reporting requirements state otherwise)\nFor Sick Absences that Exceed 6+ Consecutive Days\nSick absences that are 6 days or longer are considered a leave of absence.",
+        "section": "Time Off Types / Reporting Procedures",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 113,
+        "line_end": 124,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "При больничном продолжительностью три последовательных дня сотрудник должен уведомить своего руководителя об отсутствии.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Сотрудник не обязан раскрывать медицинскую информацию при уведомлении руководителя об отсутствии по болезни.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "При отсутствии по болезни в течение трех дней необходимо внести данные об этом в Workday, выбрав метку «Out Sick».",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Данные о времени болезни автоматически обновляются в системе Time Off by Deel после внесения в Workday.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C4"
+      },
+      {
+        "text": "При отсутствии менее шести последовательных дней предоставление справки от врача не требуется, если иное не предусмотрено законодательными требованиями в стране проживания сотрудника.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C5"
+      },
+      {
+        "text": "Законодательные требования к отчетности в стране проживания сотрудника имеют приоритет над общими правилами компании.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "id": "C6"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C5",
+          "C6"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "sick leave procedure three consecutive days",
+          "medical certificate requirement sick leave three days"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C5",
+              "C6"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 8650,
+      "output_tokens": 904,
+      "total_tokens": 9554,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 52.03153939999174
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 4,
+      "faithfulness": 5,
+      "citation_precision": 5
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 6,
+      "citation_precision": 6
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C5",
+        "C6"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        },
+        {
+          "claim_id": "C5",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        },
+        {
+          "claim_id": "C6",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:17"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:10:18.617493+00:00"
+}

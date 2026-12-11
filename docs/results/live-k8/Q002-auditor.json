@@ -1,0 +1,484 @@
+{
+  "id": "Q002",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Разрешается ли пользоваться корпоративным MacBook GitLab для личной почты или просмотра фильма?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Разрешено ли использование корпоративного MacBook GitLab для личных целей, таких как проверка личной почты?",
+        "query": "personal use of company equipment",
+        "id": "R1"
+      },
+      {
+        "text": "Разрешено ли использование корпоративного MacBook GitLab для просмотра фильмов или развлекательного контента?",
+        "query": "acceptable use policy personal media",
+        "id": "R2"
+      },
+      {
+        "text": "Наличие специфических ограничений в индивидуальных трудовых договорах, которые могут запрещать личное использование оборудования.",
+        "query": "GitLab employment contract personal use restrictions",
+        "id": "R3"
+      },
+      {
+        "text": "Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств.",
+        "query": "GitLab acceptable use policy security monitoring local law restrictions",
+        "id": "R4"
+      },
+      {
+        "text": "Specific examples of local jurisdictions where security monitoring of personal use is prohibited.",
+        "query": "countries where employee monitoring of personal device use is prohibited by law",
+        "id": "R5"
+      },
+      {
+        "text": "Procedures for employees to verify if their specific employment contract contains conflicting clauses regarding personal use.",
+        "query": "how to check employment contract for GitLab personal use restrictions",
+        "id": "R6"
+      },
+      {
+        "text": "Clarification on whether there is a centralized internal portal or HR contact to query specific contract clauses regarding equipment usage.",
+        "query": "GitLab internal contact for employment contract policy questions",
+        "id": "R7"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/spending-company-money.txt:2",
+        "text": "1. As a public company, GitLab has an obligation to act in the best interests of the corporation and its shareholders. This obligation is shared by all team members and is the basis of our global travel and expense policy as a public company; team members must be thoughtful in spending the Company's money.\n1. Spending Company money includes travel and expenses.\n1. You may privately use GitLab property, a MacBook for example, to check your private e-mails or watch a movie as long as it does not violate the law, harm GitLab, or interfere with Intellectual Property. More details can be found in the Internal Acceptable Use Policy.\n1. File your expense report in a timely manner, as expense claims over 90 days from purchase date will not be reimbursed unless approved by your Manager.  The sooner it is submitted, the sooner you will get reimbursement.\n1. If team members knowingly submit expenses for reimbursement for personal purchases that are not covered in the expense policy, this is a violation of our Code of Business Conduct & Ethics.",
+        "section": "Spending Company Money / Guidelines",
+        "source_file": "data/raw/handbook/finance/spending-company-money.txt",
+        "line_start": 7,
+        "line_end": 11,
+        "url": "https://handbook.gitlab.com/handbook/finance/spending-company-money/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:3",
+        "text": "Acceptable Use and Security Requirements of Computing Resources at GitLab\nGitLab-managed assets are provided to conduct GitLab business, with consideration given for limited personal use subject to any conflicting statements contained in any individual employment contracts or agreements. Our company uses global electronic communications and resources as routine parts of our business activities. Personal and professional use of GitLab-managed assets are subject to security monitoring and protection, unless prohibited under the local laws of a respective Team Member's jurisdiction. It is essential that electronic resources used to perform company business are protected to ensure that these resources are accessible for business purposes and operated in a cost-effective manner, that our company's reputation is protected, and that we minimize the potential for legal risk.\nThose receiving GitLab-provided assets are responsible for exercising good judgment when using GitLab-managed computers and accessing GitLab-managed data.",
+        "section": "GitLab Internal Acceptable Use Policy / Procedure",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 22,
+        "line_end": 26,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:11",
+        "text": "Team Members and contractors may not use GitLab-managed resources for activities that are illegal or prohibited under applicable law, no matter the circumstances.\nSecurity requirements for GitLab production and corporate environments and on GitLab-managed assets must not be disabled without security approval via the Information Security Policy Exception Management Process.",
+        "section": "GitLab Internal Acceptable Use Policy / Unacceptable Use",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 74,
+        "line_end": 76,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/acceptable-use-policy.txt:13",
+        "text": "Using a GitLab computing asset to procure or transmit material that is in violation of sexual harassment policies or that creates a hostile workplace.\nMaking fraudulent offers of products, items, or services originating from any GitLab account.\nIntentionally accessing data or logging into a computer or account that the Team Member or contractor is not authorized to access, or disrupting network communication, computer processing, or access.\nExecuting any form of network monitoring that intercepts data not intended for the Team Member's or contractor's computer, except when troubleshooting networking issues for the benefit of GitLab.\nAttempting to bypass, modify, disable or tamper with security controls or logs.\nAttempting to uninstall security controls without prior approval from a Security manager\nCircumventing user authentication or security of any computer host, network, or account used by GitLab.\nTunneling between network segments or security zones (e.g., gprd, gstg, ops, ci, ngrok), except when troubleshooting issues for the benefit of GitLab.",
+        "section": "GitLab Internal Acceptable Use Policy / Unacceptable System and Network Activities",
+        "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+        "line_start": 88,
+        "line_end": 95,
+        "url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:19",
+        "text": "1. Eligibility for GitLab’s Sick Time policy will require team members to provide evidence, in accordance with local requirements, supporting the need for Sick Leave. Please be aware that the exact documentation required may vary by location (i.e. medical certificate, doctor’s note, fit note, etc.). Please review your employment contract or your country’s Sick Time policy to determine what documentation may be needed.",
+        "section": "Time Off Types / Reporting Procedures",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 133,
+        "line_end": 133,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудники GitLab обязаны проявлять здравый смысл при использовании корпоративных компьютеров для личных целей.",
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Личное использование активов GitLab может быть ограничено или запрещено положениями индивидуальных трудовых договоров или соглашений.",
+        "requirement_ids": [
+          "R3"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Сотрудникам не предоставлено информации о конкретных юрисдикциях, где мониторинг безопасности личного использования устройств запрещен законом.",
+        "requirement_ids": [
+          "R5"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Для проверки наличия ограничений на личное использование оборудования сотруднику следует ознакомиться со своим индивидуальным трудовым договором.",
+        "requirement_ids": [
+          "R6"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "id": "C4"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R3",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R4",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти подтверждение аспекта: Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств.",
+        "query": "GitLab acceptable use policy security monitoring local law restrictions — required evidence: Нужно найти подтверждение аспекта: Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств."
+      },
+      {
+        "requirement_id": "R5",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "The handbook acknowledges that local laws may prohibit monitoring, but does not provide a list or examples of specific jurisdictions where such restrictions apply.",
+        "query": "countries where employee monitoring of personal device use is prohibited by law — required evidence: The handbook acknowledges that local laws may prohibit monitoring, but does not provide a list or examples of specific jurisdictions where such restrictions apply."
+      },
+      {
+        "requirement_id": "R6",
+        "status": "full",
+        "claim_ids": [
+          "C4"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R7",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти доказательство для аспекта: Clarification on whether there is a centralized internal portal or HR contact to query specific contract clauses regarding equipment usage.",
+        "query": "GitLab internal contact for employment contract policy questions"
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "personal use of company equipment",
+          "acceptable use policy personal media"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/spending-company-money.txt:2",
+          "handbook/people-group/acceptable-use-policy.txt:3"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            "evidence_ids": [
+              "handbook/finance/spending-company-money.txt:2",
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            "evidence_ids": [
+              "handbook/finance/spending-company-money.txt:2",
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Наличие специфических ограничений в индивидуальных трудовых договорах, которые могут запрещать личное использование оборудования.",
+            "query": "GitLab employment contract personal use restrictions"
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств.",
+            "query": "GitLab acceptable use policy security monitoring local law restrictions"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "GitLab employment contract personal use restrictions",
+          "GitLab acceptable use policy security monitoring local law restrictions"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/acceptable-use-policy.txt:11",
+          "handbook/people-group/acceptable-use-policy.txt:13"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C4",
+              "C5"
+            ],
+            "evidence_ids": [
+              "handbook/finance/spending-company-money.txt:2",
+              "handbook/people-group/acceptable-use-policy.txt:3",
+              "handbook/people-group/acceptable-use-policy.txt:11"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C4",
+              "C5"
+            ],
+            "evidence_ids": [
+              "handbook/finance/spending-company-money.txt:2",
+              "handbook/people-group/acceptable-use-policy.txt:3",
+              "handbook/people-group/acceptable-use-policy.txt:11"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R4",
+            "status": "full",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Specific examples of local jurisdictions where security monitoring of personal use is prohibited.",
+            "query": "countries where employee monitoring of personal device use is prohibited by law"
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Procedures for employees to verify if their specific employment contract contains conflicting clauses regarding personal use.",
+            "query": "how to check employment contract for GitLab personal use restrictions"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "queries": [
+          "countries where employee monitoring of personal device use is prohibited by law",
+          "how to check employment contract for GitLab personal use restrictions"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:19"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R4",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти подтверждение аспекта: Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств.",
+            "query": "GitLab acceptable use policy security monitoring local law restrictions — required evidence: Нужно найти подтверждение аспекта: Особенности местного законодательства, которые могут ограничивать мониторинг безопасности при личном использовании корпоративных устройств."
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The handbook acknowledges that local laws may prohibit monitoring, but does not provide a list or examples of specific jurisdictions where such restrictions apply.",
+            "query": "countries where employee monitoring of personal device use is prohibited by law — required evidence: The handbook acknowledges that local laws may prohibit monitoring, but does not provide a list or examples of specific jurisdictions where such restrictions apply."
+          },
+          {
+            "requirement_id": "R6",
+            "status": "full",
+            "claim_ids": [
+              "C4"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/acceptable-use-policy.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R7",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Clarification on whether there is a centralized internal portal or HR contact to query specific contract clauses regarding equipment usage.",
+            "query": "GitLab internal contact for employment contract policy questions"
+          }
+        ]
+      }
+    ],
+    "stop_reason": "budget",
+    "usage": {
+      "calls": 10,
+      "input_tokens": 34583,
+      "output_tokens": 3052,
+      "total_tokens": 37635,
+      "calls_with_usage": 10
+    },
+    "latency_seconds": 78.26451149999048
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 1,
+      "faithfulness": 0,
+      "citation_precision": 0
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 4,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1
+      ],
+      "supported_claim_ids": [],
+      "valid_citations": []
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:37:36.591591+00:00"
+}

@@ -1,0 +1,176 @@
+{
+  "paired_question_ids": [
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q012",
+    "Q013",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q020"
+  ],
+  "expected_question_ids": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q013",
+    "Q014",
+    "Q015",
+    "Q016",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024",
+    "Q025",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q029",
+    "Q030",
+    "Q031",
+    "Q032",
+    "Q033",
+    "Q034",
+    "Q035",
+    "Q036",
+    "Q037",
+    "Q038",
+    "Q039",
+    "Q040",
+    "Q041",
+    "Q042",
+    "Q043",
+    "Q044",
+    "Q045",
+    "Q046",
+    "Q047",
+    "Q048",
+    "Q049",
+    "Q050"
+  ],
+  "modes": {
+    "standard": {
+      "successful": 19,
+      "failed": 2,
+      "pending": 29,
+      "paired_questions": 13,
+      "answer_completeness": {
+        "value": 0.8205128205128205,
+        "numerator": 32,
+        "denominator": 39
+      },
+      "faithfulness": {
+        "value": 0.8108108108108109,
+        "numerator": 30,
+        "denominator": 37
+      },
+      "citation_precision": {
+        "value": 0.7441860465116279,
+        "numerator": 32,
+        "denominator": 43
+      },
+      "mean_iterations": 1,
+      "median_latency_seconds": 14.783311800012598,
+      "mean_calls": 3,
+      "mean_total_tokens": 8359,
+      "answered_questions": 12
+    },
+    "critic": {
+      "successful": 19,
+      "failed": 1,
+      "pending": 30,
+      "paired_questions": 13,
+      "answer_completeness": {
+        "value": 0.8205128205128205,
+        "numerator": 32,
+        "denominator": 39
+      },
+      "faithfulness": {
+        "value": 0.8529411764705882,
+        "numerator": 29,
+        "denominator": 34
+      },
+      "citation_precision": {
+        "value": 0.775,
+        "numerator": 31,
+        "denominator": 40
+      },
+      "mean_iterations": 1,
+      "median_latency_seconds": 20.504853199992795,
+      "mean_calls": 4,
+      "mean_total_tokens": 10249.692307692309,
+      "answered_questions": 12
+    },
+    "auditor": {
+      "successful": 19,
+      "failed": 1,
+      "pending": 30,
+      "paired_questions": 13,
+      "answer_completeness": {
+        "value": 0.8461538461538461,
+        "numerator": 33,
+        "denominator": 39
+      },
+      "faithfulness": {
+        "value": 0.8723404255319149,
+        "numerator": 41,
+        "denominator": 47
+      },
+      "citation_precision": {
+        "value": 0.8035714285714286,
+        "numerator": 45,
+        "denominator": 56
+      },
+      "mean_iterations": 1.6923076923076923,
+      "median_latency_seconds": 33.24032710000756,
+      "mean_calls": 6.076923076923077,
+      "mean_total_tokens": 19189.384615384617,
+      "answered_questions": 13
+    },
+    "full": {
+      "successful": 14,
+      "failed": 6,
+      "pending": 30,
+      "paired_questions": 13,
+      "answer_completeness": {
+        "value": 0.8461538461538461,
+        "numerator": 33,
+        "denominator": 39
+      },
+      "faithfulness": {
+        "value": 0.9069767441860465,
+        "numerator": 39,
+        "denominator": 43
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "numerator": 45,
+        "denominator": 50
+      },
+      "mean_iterations": 1.3846153846153846,
+      "median_latency_seconds": 30.456676500005415,
+      "mean_calls": 6.538461538461538,
+      "mean_total_tokens": 19808.153846153848,
+      "answered_questions": 12
+    }
+  },
+  "blocker": "Прогон не завершён: наблюдались ответы Gemini 429 и 503. Снимок частичного эксперимента от 11 декабря 2026 года."
+}

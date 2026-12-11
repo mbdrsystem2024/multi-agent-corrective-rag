@@ -1,0 +1,199 @@
+{
+  "id": "Q005",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "К какому сроку сотрудники должны подавать отчёты о расходах и на какие даты приходятся окончания финансовых кварталов GitLab?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Установить крайний срок подачи сотрудниками отчетов о расходах.",
+        "query": "expense report submission deadline",
+        "id": "R1"
+      },
+      {
+        "text": "Определить даты окончания финансовых кварталов в GitLab.",
+        "query": "GitLab fiscal quarter end dates",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:72",
+        "text": "The expense needs to be submitted in the same month as the event or if not possible due to the timing of the event, the latest acceptable submission will be before the end of the fiscal quarter that the event took place.\nExpense Type / Navan Policy Category: Team members to please use T&E accounts for their own individual expenses relating to any team building events (ie meals, travel, transportation)\nClassification: FY26 Team Building Budget",
+        "section": "Global Travel and Expense Policy / Team Building",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 583,
+        "line_end": 586,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:82",
+        "text": "All Individual contractors or C2C, with exception of Nigeria will be reimbursed by iiPay by the 22nd of each month. All expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) by the 3rd of each month to be included in the current month payment. For contractors with C2C status, be sure to contact the Payroll team via Compass and submit a request under the Expenses -> General Expenses page of Compass if you need to set up a separate bank for your expense reimbursement.",
+        "section": "Global Travel and Expense Policy / Expense Submission Process for Business Travel",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 659,
+        "line_end": 659,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:3",
+        "text": "As a public company, GitLab has an obligation to act in the best interests of the corporation and its shareholders. This obligation is shared by all Team Members and is the basis of our global travel and expense policy as a public company; Team Members must be thoughtful in spending the company's money.\nUse best judgment to ensure that all travel is business critical and all expenses are deemed \"ordinary and necessary\". Team Members should consider conducting meetings via audio or video conferencing when appropriate.\nRead, understand and adhere to GitLab's Global Travel & Expense policy.\nTeam Members are also expected to inform their direct manager of all business trip plans prior to booking to ensure that the proposed trip is within their departmental budget. Team Members must receive Manager approval for any proposed business critical trips.\nSubmit all expenses timely. All Team Members should submit expenses by the end of the fiscal quarter in which the expense was incurred. GitLab's fiscal quarter end dates are January 31, April 30, July 31, October 31.",
+        "section": "Global Travel and Expense Policy / Team Members:",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 19,
+        "line_end": 23,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудники должны подавать отчёты о расходах в том же месяце, когда произошло событие, либо, если это невозможно, до окончания финансового квартала, в котором был произведён расход.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:72",
+          "handbook/finance/expenses.txt:3"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Для индивидуальных подрядчиков и C2C-контракторов (за исключением Нигерии) отчёты о расходах должны быть поданы и одобрены отделом расчётов с кредиторами до 3-го числа каждого месяца для включения в выплату текущего месяца.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:82"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Датами окончания финансовых кварталов GitLab являются 31 января, 30 апреля, 31 июля и 31 октября.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:3"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:72",
+          "handbook/finance/expenses.txt:82",
+          "handbook/finance/expenses.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C3"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:3"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "expense report submission deadline",
+          "GitLab fiscal quarter end dates"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:72",
+          "handbook/finance/expenses.txt:82",
+          "handbook/finance/expenses.txt:3"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:72",
+              "handbook/finance/expenses.txt:82",
+              "handbook/finance/expenses.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:3"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 11326,
+      "output_tokens": 660,
+      "total_tokens": 11986,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 25.16689629998291
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 1,
+      "citation_precision": 1
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 3,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C3"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/finance/expenses.txt:3"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:45:23.749375+00:00"
+}

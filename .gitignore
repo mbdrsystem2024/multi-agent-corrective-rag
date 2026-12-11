@@ -229,3 +229,5 @@ chroma_db/
 memory/
 .env.*
 !.env.example
+!.env.corrective.example
+eval/runs/

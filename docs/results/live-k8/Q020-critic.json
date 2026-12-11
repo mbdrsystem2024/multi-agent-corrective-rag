@@ -1,0 +1,225 @@
+{
+  "id": "Q020",
+  "mode": "critic",
+  "status": "ok",
+  "result": {
+    "question": "Куда может обратиться человек, столкнувшийся с харассментом в GitLab, если не хочет разговаривать с нарушителем напрямую, и кто затем проводит расследование?",
+    "mode": "critic",
+    "requirements": [
+      {
+        "text": "Определить каналы обращения при столкновении с харассментом в GitLab, если прямой контакт с нарушителем нежелателен.",
+        "query": "harassment reporting channels",
+        "id": "R1"
+      },
+      {
+        "text": "Установить, кто несет ответственность за проведение расследования по фактам харассмента в GitLab.",
+        "query": "harassment investigation process",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/anti-harassment.txt:16",
+        "text": "1. Any individual who believes they have been the target of harassment of any kind is encouraged to immediately and directly address the harasser, letting them know that their behavior is unwelcome, offensive, and must stop immediately.\n1. If they do not wish to address the harasser directly or the behavior doesn't cease, they should report the misconduct to the Chief People Officer, Team Member Relations or a People Business Partner.\n1. Once reported, an impartial investigation will be conducted by a People Business Partner or by an independent third party, depending on the severity and circumstances of the complaint.\n1. Individual(s) reporting an incident or pattern of behavior will be asked to provide a written account, including any action(s) causing concern, the dates and times such actions occurred, and the names of anyone involved, including the participants and witnesses. All complaints or concerns of alleged harassment or discrimination will be taken seriously and handled confidentially.",
+        "section": "Anti-Harassment Policy / Reporting Alleged Harassment",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 91,
+        "line_end": 94,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:37",
+        "text": "1. If you decide that it would not be appropriate for the Company to deal with your complaint under the informal procedure, or having done so you are not satisfied with the outcome, you should proceed to the Formal Procedure.\nFormal procedure\n1. To begin with, you should make a formal complaint in writing via Lighthouse, giving concrete examples of the alleged bullying, harassment and/or sexual harassment, the dates of any such incidents and details of witnesses, where possible. You may make your complaint anonymously if you wish.\n1. The alleged perpetrator(s) will then be notified in writing that an allegation of bullying, harassment and/or sexual harassment has been made against them. A meeting will be arranged at which the alleged perpetrator(s) will be told that they will be given a fair opportunity to respond to each and every allegation of bullying, harassment and/or sexual harassment and they will be given a copy of your written complaint together with a copy of this policy.\n1. A copy of this policy will also be provided to the complainant.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 266,
+        "line_end": 272,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:19",
+        "text": "The Chief People Officer and People Business Partners are responsible for:\n1. Ensuring that any individual filing a complaint and any accused individual(s) are made aware of the seriousness of misconduct.\n1. Explaining GitLab's no tolerance harassment policy and investigation procedures to all individuals included in a complaint.\n1. Arranging for an immediate investigation of alleged misconduct and the preparation of a written report summarizing the results of the investigation and making recommendations for remediation to designated company officials.\n1. Notifying appropriate authorities (police, FBI, country specific bureaus) when criminal activities are alleged.\n1. Exploring informal means of resolving potential harassment if a written (formal) complaint is not made when verbal allegations are shared.\nClassification of disciplinary action",
+        "section": "Anti-Harassment Policy / The Role of People Business Partners",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 119,
+        "line_end": 127,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:38",
+        "text": "1. One or more designated members of the People Group (the Designated Person) will be responsible for carrying out an initial investigation into your complaint. The investigator may agree on terms of reference of the investigation with both you and the alleged perpetrator(s) in advance, and you and the alleged perpetrator(s) will be notified of the likely timescale for completion. This initial meeting will take place as soon as reasonably practicable following receipt of your complaint. If the Company considers it appropriate to do so, the Company reserves the right, at its discretion, to appoint or engage an external third party to conduct the investigation.\n1. Where the allegations made are of a severe nature, the Company reserves the right to suspend the alleged perpetrator(s) on full pay pending an investigation.",
+        "section": "Anti-Harassment Policy / Informal Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 273,
+        "line_end": 274,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/anti-harassment.txt:23",
+        "text": "1. After the investigation, the conclusion and a proposal for appropriate measures will be handed over to the responsible person within GitLab.\n1. GitLab will take the appropriate measures.",
+        "section": "Anti-Harassment Policy / Complaint Procedure",
+        "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+        "line_start": 179,
+        "line_end": 180,
+        "url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Если сотрудник не желает обращаться к нарушителю напрямую, он может сообщить о неправомерном поведении Chief People Officer, в отдел Team Member Relations или People Business Partner.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:16"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Для подачи официальной жалобы сотрудник может воспользоваться системой Lighthouse, при этом допускается возможность подачи жалобы анонимно.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:37"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": {
+      "findings": [
+        {
+          "claim_id": "C1",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:16"
+          ],
+          "reason": "The text explicitly states that if an individual does not wish to address the harasser directly, they should report the misconduct to the Chief People Officer, Team Member Relations, or a People Business Partner."
+        },
+        {
+          "claim_id": "C2",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:37"
+          ],
+          "reason": "The text confirms that for the formal procedure, a complaint can be made in writing via Lighthouse and that it may be made anonymously."
+        },
+        {
+          "claim_id": "C3",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:16"
+          ],
+          "reason": "The text states that an impartial investigation will be conducted by a People Business Partner or an independent third party, depending on the severity and circumstances."
+        },
+        {
+          "claim_id": "C4",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:38"
+          ],
+          "reason": "The text specifies that a designated member of the People Group (Designated Person) is responsible for the initial investigation, with the company reserving the right to appoint an external third party."
+        },
+        {
+          "claim_id": "C5",
+          "verdict": "supported",
+          "supported_ids": [
+            "handbook/people-group/anti-harassment.txt:19"
+          ],
+          "reason": "The text explicitly lists the Chief People Officer and People Business Partners as responsible for arranging an immediate investigation of alleged misconduct."
+        }
+      ],
+      "conflicts": [
+        {
+          "types": [
+            "procedural_contradictions",
+            "role_contradictions"
+          ],
+          "requirement_ids": [
+            "R2"
+          ],
+          "claim_ids": [
+            "C3",
+            "C4",
+            "C5"
+          ],
+          "evidence_ids": [
+            "handbook/people-group/anti-harassment.txt:16",
+            "handbook/people-group/anti-harassment.txt:38",
+            "handbook/people-group/anti-harassment.txt:19"
+          ],
+          "description": "There is a procedural overlap regarding who conducts the investigation. C3/C5 identify the People Business Partner (or CPO) as the investigator/organizer, while C4 introduces a 'Designated Person' from the People Group as the primary investigator for the formal procedure. The documents do not explicitly resolve whether these roles are synonymous or distinct in the context of different procedures.",
+          "resolved": false,
+          "resolution": ""
+        }
+      ]
+    },
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "harassment reporting channels",
+          "harassment investigation process"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/anti-harassment.txt:16",
+          "handbook/people-group/anti-harassment.txt:37",
+          "handbook/people-group/anti-harassment.txt:19",
+          "handbook/people-group/anti-harassment.txt:38",
+          "handbook/people-group/anti-harassment.txt:23"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 12837,
+      "output_tokens": 1390,
+      "total_tokens": 14227,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 20.405835399986245
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 4,
+      "faithfulness": 1,
+      "citation_precision": 1
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supported_claim_ids": [
+        "C1"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/anti-harassment.txt:16"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:22:51.673190+00:00"
+}

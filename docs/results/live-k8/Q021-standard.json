@@ -1,0 +1,8 @@
+{
+  "id": "Q021",
+  "mode": "standard",
+  "status": "error",
+  "error": "Gemini API вернул 429 (исчерпана квота или превышен лимит частоты).",
+  "result": null,
+  "recorded_at_utc": "2026-12-11T17:53:57.382449+00:00"
+}

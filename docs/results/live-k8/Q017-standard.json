@@ -1,0 +1,113 @@
+{
+  "id": "Q017",
+  "mode": "standard",
+  "status": "ok",
+  "result": {
+    "question": "Как устроен возврат к работе с нагрузкой 50% после родительского отпуска: сколько он обычно длится и нужно ли оформлять его в Workday?",
+    "mode": "standard",
+    "requirements": [
+      {
+        "text": "Определить стандартную продолжительность периода возврата к работе с нагрузкой 50% после родительского отпуска.",
+        "query": "parental leave phased return duration",
+        "id": "R1"
+      },
+      {
+        "text": "Уточнить необходимость оформления возврата к работе с нагрузкой 50% после родительского отпуска в системе Workday.",
+        "query": "phased return to work Workday process",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:10",
+        "text": "It’s important to acknowledge that returning to work after Parental Leave can be difficult. Even with smooth reentries, life and work interplay differently when one adds another member to their family. Everyone transitions differently, and the impact on an individual varies depending on role, as well as a litany of personal factors.\nAbout a week before your expected return, the Absence Management team will send you a welcome back email which will share resources and ask you to confirm your return to work date. Please respond by confirming the date you will return.\nMore Return-to-work Resources shared here.\nReturning to Work at 50% Capacity\nReturning to work after parental leave can be challenging as you balance new family responsibilities while reintegrating into a workplace that has evolved during your absence.\nTo support this transition, GitLab offers team members the option to return at 50% capacity. This program is not tracked in Workday and does not require the Absence Management team’s review or approval. To utilize this benefit:",
+        "section": "Leave Types / Returning to Work",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 64,
+        "line_end": 74,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Программа возврата к работе с нагрузкой 50% после родительского отпуска не требует оформления в системе Workday.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Возврат к работе с нагрузкой 50% не требует проверки или одобрения со стороны команды Absence Management.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": null,
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "parental leave phased return duration",
+          "phased return to work Workday process"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 3,
+      "input_tokens": 9681,
+      "output_tokens": 440,
+      "total_tokens": 10121,
+      "calls_with_usage": 3
+    },
+    "latency_seconds": 11.402054500009399
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "denominator": {
+      "answer_completeness": 4,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        3,
+        4
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:10"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:15:03.243775+00:00"
+}

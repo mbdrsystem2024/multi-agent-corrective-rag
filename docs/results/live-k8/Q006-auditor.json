@@ -1,0 +1,473 @@
+{
+  "id": "Q006",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Сотрудник купил для работы монитор за 100 долларов, оплатив 50 долларов подарочной картой и 50 своими деньгами. Сколько GitLab возместит?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Определить правила возмещения расходов на оборудование для сотрудников GitLab.",
+        "query": "GitLab equipment reimbursement policy",
+        "id": "R1"
+      },
+      {
+        "text": "Установить, подлежат ли возмещению расходы, оплаченные подарочными картами.",
+        "query": "reimbursement gift card payment",
+        "id": "R2"
+      },
+      {
+        "text": "Установить, подлежат ли возмещению расходы, оплаченные личными средствами сотрудника.",
+        "query": "reimbursement personal funds payment",
+        "id": "R3"
+      },
+      {
+        "text": "Выяснить, существует ли лимит или ограничение на возмещение стоимости монитора.",
+        "query": "monitor reimbursement limit",
+        "id": "R4"
+      },
+      {
+        "text": "Clarification on whether the reimbursed amount is deducted from the annual home office stipend allowance.",
+        "query": "GitLab home office stipend reimbursement deduction rules",
+        "id": "R5"
+      },
+      {
+        "text": "Необходимость подтверждения покупки документами (чеками) при использовании подарочных карт.",
+        "query": "GitLab expense reimbursement receipt requirements for gift cards",
+        "id": "R6"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/finance/expenses.txt:52",
+        "text": "These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\nAs you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\nExisting Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.",
+        "section": "Global Travel and Expense Policy / Equipment",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 380,
+        "line_end": 382,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:53",
+        "text": "We want you to set up your office the way you want it. Although we don't want to put any restrictions regarding which office equipment you may purchase, we would like to outline what is covered under the term Office Equipment.\nWhat's included - Essential items which you will need to ensure you are able to perform your role in GitLab should include chair, desk, monitor, Laptop (provided), headset, external mic, external keyboard and external mouse.\nFurther to this, items like additional monitors, laptop stand, external webcam, supplementary lighting, laptop bag/case, can also be considered and expensed using the Stipend/Allowance.\nAny items outside this will fall under an exception to the policy and will require approval prior to purchase via the Compass process - Expenses -> Home Office Equipment page of Compass.\nIn addition the following items are not reimbursable: Phones, watches, smart speakers, smart TVs/smart monitors, walking pads/treadmills,tablets, book shelves, shelves, Cabinets, other furniture, wifi Mesh, Routers, Extenders/Boosters.",
+        "section": "Global Travel and Expense Policy / Equipment",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 383,
+        "line_end": 387,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:54",
+        "text": "Purchasing from Private Sellers (e.g. either new or used equipment) is allowed. To expense them, attach the screenshot of your transaction with the seller showing the amount agreed upon, payment method, and item details in the description field. If paid via online transfer, attach the receipt for back up.\nIf you have any doubts please connect with the Expense Team by submitting a request under the Expenses -> Home Office Equipment page of Compass. Please note that these purchases are still reviewed by your manager and accounting teams, and any misappropriation of these funds will be flagged.\nNew Hires- 1,500 USD (or equivalent local currency) Guidelines\nPurchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\nPlease ensure any equipment purchased is compliant with policy. See below for listing.\nExisting Team Members- 500 USD (or equivalent local currency) Refresh Guidelines\nThis is a yearly refresh amount. It will reset at the beginning of each calendar year (January 1 to December 31).",
+        "section": "Global Travel and Expense Policy / Equipment",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 388,
+        "line_end": 398,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/finance/expenses.txt:10",
+        "text": "Personal credits and gift cards: GitLab will reimburse only the actual out-of-pocket amount paid by the employee. If personal credits, gift cards, rewards points, or other discounts are applied to a business purchase, reimbursement will be limited to the net amount charged to the employee's personal payment method.\nExample: An employee purchases a $100 monitor and applies a $50 gift card. GitLab will reimburse $50 (the amount actually paid), not the pre-discount price of $100.\nExpense items must clearly state if the spend includes amounts for clients / non-Team Members. Tax requirements in certain countries require us to account for client spending differently.\nAnything submitted outside of these guidelines will be flagged as Out of Policy.\nAll work-related expenses (internet, co-working space, other monthly subscription, etc.) are not reimbursable while on Leave of any kind.",
+        "section": "Global Travel and Expense Policy / 3. General Guidelines",
+        "source_file": "data/raw/handbook/finance/expenses.txt",
+        "line_start": 61,
+        "line_end": 65,
+        "url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "GitLab возместит сотруднику 50 долларов за покупку монитора, так как компания компенсирует только фактически потраченную сумму личных средств, исключая стоимость, покрытую подарочными картами.",
+        "requirement_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:10"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Возмещение расходов на оборудование для домашнего офиса ограничено лимитом в 1500 долларов для новых сотрудников в первый год работы или 500 долларов ежегодно для действующих сотрудников.",
+        "requirement_ids": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:52",
+          "handbook/finance/expenses.txt:54"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Монитор входит в перечень оборудования, расходы на которое могут быть возмещены в рамках стипендии или ежегодного лимита на обустройство домашнего офиса.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:53"
+        ],
+        "id": "C3"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:52",
+          "handbook/finance/expenses.txt:53",
+          "handbook/finance/expenses.txt:54",
+          "handbook/finance/expenses.txt:10"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:10"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R3",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:10"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R4",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:52",
+          "handbook/finance/expenses.txt:54"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R5",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/finance/expenses.txt:52",
+          "handbook/finance/expenses.txt:54"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R6",
+        "status": "missing",
+        "claim_ids": [],
+        "evidence_ids": [],
+        "missing": "Нужно найти доказательство для аспекта: Необходимость подтверждения покупки документами (чеками) при использовании подарочных карт.",
+        "query": "GitLab expense reimbursement receipt requirements for gift cards"
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "GitLab equipment reimbursement policy",
+          "reimbursement gift card payment",
+          "reimbursement personal funds payment",
+          "monitor reimbursement limit"
+        ],
+        "new_evidence_ids": [
+          "handbook/finance/expenses.txt:52",
+          "handbook/finance/expenses.txt:53",
+          "handbook/finance/expenses.txt:54",
+          "handbook/finance/expenses.txt:10"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R4",
+            "status": "partial",
+            "claim_ids": [
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "The evidence confirms the reimbursement amount for the specific transaction but does not explicitly state if the $50 reimbursement counts against the annual $500 or $1,500 home office stipend limits.",
+            "query": "GitLab home office stipend deduction for partial gift card payments"
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Clarification on whether the reimbursed amount is deducted from the annual home office stipend allowance.",
+            "query": "GitLab home office stipend reimbursement deduction rules"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "queries": [
+          "GitLab home office stipend deduction for partial gift card payments",
+          "GitLab home office stipend reimbursement deduction rules"
+        ],
+        "new_evidence_ids": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10",
+              "handbook/finance/expenses.txt:52",
+              "handbook/finance/expenses.txt:54"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R4",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:52",
+              "handbook/finance/expenses.txt:54"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R5",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "The provided evidence confirms the reimbursement amount but does not explicitly state whether the reimbursed amount is deducted from the annual home office stipend allowance, although it implies it is part of the stipend process.",
+            "query": "GitLab home office stipend reimbursement deduction rules — required evidence: The provided evidence confirms the reimbursement amount but does not explicitly state whether the reimbursed amount is deducted from the annual home office stipend allowance, although it implies it is part of the stipend process."
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "queries": [
+          "GitLab home office stipend reimbursement deduction rules — required evidence: The provided evidence confirms the reimbursement amount but does not explicitly state whether the reimbursed amount is deducted from the annual home office stipend allowance, although it implies it is part of the stipend process."
+        ],
+        "new_evidence_ids": [],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:52",
+              "handbook/finance/expenses.txt:53",
+              "handbook/finance/expenses.txt:54",
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R3",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:10"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R4",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:52",
+              "handbook/finance/expenses.txt:54"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R5",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/finance/expenses.txt:52",
+              "handbook/finance/expenses.txt:54"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R6",
+            "status": "missing",
+            "claim_ids": [],
+            "evidence_ids": [],
+            "missing": "Нужно найти доказательство для аспекта: Необходимость подтверждения покупки документами (чеками) при использовании подарочных карт.",
+            "query": "GitLab expense reimbursement receipt requirements for gift cards"
+          }
+        ]
+      }
+    ],
+    "stop_reason": "budget",
+    "usage": {
+      "calls": 10,
+      "input_tokens": 35887,
+      "output_tokens": 2615,
+      "total_tokens": 38502,
+      "calls_with_usage": 10
+    },
+    "latency_seconds": 103.43413280000095
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 2,
+      "faithfulness": 1,
+      "citation_precision": 1
+    },
+    "denominator": {
+      "answer_completeness": 2,
+      "faithfulness": 3,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2
+      ],
+      "supported_claim_ids": [
+        "C1"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/finance/expenses.txt:10"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T14:50:59.591449+00:00"
+}

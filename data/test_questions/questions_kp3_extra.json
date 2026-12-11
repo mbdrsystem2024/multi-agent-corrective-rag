@@ -1,0 +1,492 @@
+[
+  {
+    "id": "Q021",
+    "question": "Как часто руководители должны проверять расходы команды и кому сразу сообщать о сомнительных транзакциях?",
+    "expected_answer": "Проверяют все расходы команды ежемесячно. О сомнениях сразу сообщают в Accounts Payable.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L31",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 31,
+        "quote": "Managers are expected to review their team's expenses in their entirety every month, and must flag any concerns immediately to the Accounts Payable team.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L31"
+      }
+    ]
+  },
+  {
+    "id": "Q022",
+    "question": "За сколько рабочих дней обрабатываются отчёты о расходах, которым нужна проверка AP Admin?",
+    "expected_answer": "Не позднее 7 рабочих дней с даты подачи.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L41",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 41,
+        "quote": "within 7 working days from the date submitted",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L41"
+      }
+    ]
+  },
+  {
+    "id": "Q023",
+    "question": "Можно ли оставить описание расхода в Navan пустым, если поле выглядит необязательным, и что будет при пропуске?",
+    "expected_answer": "Описание обязательно, даже если поле выглядит необязательным. Расход вернут сотруднику для заполнения описания.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L55",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 55,
+        "quote": "This box is showing as optional but we require this to be filled in.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L55"
+      },
+      {
+        "line": 57,
+        "quote": "If left blank, the expense will be bounced back to the team member to complete this portion.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L57"
+      }
+    ]
+  },
+  {
+    "id": "Q024",
+    "question": "Каков обычный месячный лимит возмещения и кто одобряет расходы после его достижения?",
+    "expected_answer": "Лимит составляет 10 000 долларов США или сумму в местной валюте. После достижения лимита расходы одобряет команда Accounts Payable в Navan.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L58",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 58,
+        "quote": "The maximum monthly limit to be reimbursed is $10K USD (or local currency equivalent). Once this limit has been reached, all expense items will need to be approved by the A/P team in Navan.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L58"
+      }
+    ]
+  },
+  {
+    "id": "Q025",
+    "question": "Если сотрудник оплатил рабочий интернет сразу за год, как ему подавать расходы на возмещение?",
+    "expected_answer": "Годовую сумму делят на 12 месяцев. Расходы подают ежемесячно.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L60",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 60,
+        "quote": "Although you paid for a year upfront for the internet, you must divide the total by 12 months and submit the cost monthly",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L60"
+      }
+    ]
+  },
+  {
+    "id": "Q026",
+    "question": "Возмещаются ли рабочий интернет и коворкинг во время отпуска или другого Leave?",
+    "expected_answer": "Рабочие расходы, в том числе интернет и коворкинг, не возмещаются во время любого Leave.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L65",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 65,
+        "quote": "All work-related expenses (internet, co-working space, other monthly subscription, etc.) are not reimbursable while on Leave of any kind.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L65"
+      }
+    ]
+  },
+  {
+    "id": "Q027",
+    "question": "Может ли сотрудник скрыть персональные данные на чеке и обязан ли он это делать?",
+    "expected_answer": "Персональные данные на чеке можно скрыть. Скрывать данные необязательно.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L67",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 67,
+        "quote": "so feel free to redact personal data for increased privacy. However, this is not a required step.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L67"
+      }
+    ]
+  },
+  {
+    "id": "Q028",
+    "question": "Кто по умолчанию решает, одобрить ли исключение из политики расходов, и кому передают решение, если нужны дополнительные сведения?",
+    "expected_answer": "Решение об исключении принимают администраторы Accounts Payable. При необходимости решение передают руководителю сотрудника.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L72",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 72,
+        "quote": "Any exception to the policy is granted or denied at the discretion of the AP Admins. If the Admins determine that additional input is required, they will escalate the request to the team member's manager to make a final decision.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L72"
+      }
+    ]
+  },
+  {
+    "id": "Q029",
+    "question": "Какие цели поездки выбрать в Navan для внутренней встречи без клиентов и для встречи с потенциальным клиентом?",
+    "expected_answer": "Для внутренней встречи без клиентов подходит Company meeting. Для встречи с потенциальным клиентом подходит Customer visit.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L80",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 80,
+        "quote": "Company meeting - any travel for internal meetings or events (that are not listed separately) with no customers present",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L80"
+      },
+      {
+        "line": 81,
+        "quote": "Customer visit - any travel for meetings or events where GitLab customers and prospects are in attendance",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L81"
+      }
+    ]
+  },
+  {
+    "id": "Q030",
+    "question": "На внутреннем рейсе продолжительностью шесть часов можно ли повысить класс и до какого уровня?",
+    "expected_answer": "Можно выбрать следующий класс выше стандартного эконома. Разрешённый класс должен быть ниже бизнес-класса.",
+    "source_file": "data/raw/handbook/finance/expenses.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L120",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/expenses/",
+    "evidence": [
+      {
+        "line": 120,
+        "quote": "team members are authorized to book the next class up from standard economy as long as it is below business class.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/expenses.txt#L120"
+      }
+    ]
+  },
+  {
+    "id": "Q031",
+    "question": "Какой первый способ работы с низкой результативностью предпочитает GitLab?",
+    "expected_answer": "Первый и предпочтительный шаг — коучинг.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L86",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 86,
+        "quote": "Coaching is the preferred option to deal with underperformance and is the first step in addressing performance issues.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L86"
+      }
+    ]
+  },
+  {
+    "id": "Q032",
+    "question": "Какую поддержку может предложить руководитель сотруднику, у которого проблемы с навыками?",
+    "expected_answer": "Коучинг в устной или письменной форме. Целевое обучение. Дополнительные инструменты, ресурсы или рекомендации. Наставника или коллегу-помощника на согласованный срок.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L49",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 49,
+        "quote": "coaching (verbal / written), specific training, additional tools/resources, guidance or assigning the team member a mentor or buddy for an agreed period of time",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L49"
+      }
+    ]
+  },
+  {
+    "id": "Q033",
+    "question": "С кем руководитель должен оперативно обсудить возможную низкую результативность сотрудника?",
+    "expected_answer": "Следует оперативно сообщить собственному руководителю.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L78",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 78,
+        "quote": "it is best practice to inform your manager as a priority when you've identified possible underperformance",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L78"
+      }
+    ]
+  },
+  {
+    "id": "Q034",
+    "question": "Нужно ли оформлять запись устной беседы о результативности и кто должен иметь к ней доступ?",
+    "expected_answer": "Руководитель документирует беседу. Запись передают сотруднику, чтобы к ней имели доступ обе стороны.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L88",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 88,
+        "quote": "These conversations must be documented by the manager and shared with the team member",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L88"
+      }
+    ]
+  },
+  {
+    "id": "Q035",
+    "question": "С кем согласовать применение PIP или письменного уведомления о результативности с учётом требований страны?",
+    "expected_answer": "Руководителю следует обратиться в Team Member Relations. Нужно учитывать законодательные требования по месту работы.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L105",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 105,
+        "quote": "Managers should work with Team Member Relations to understand the use of these tools and any statutory requirements based on the location.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L105"
+      }
+    ]
+  },
+  {
+    "id": "Q036",
+    "question": "Когда во время работы над низкой результативностью допускается внутренний перевод и кто это решает?",
+    "expected_answer": "Обычно переводы в этот период недоступны. Исключение возможно, когда дело исключительно в несоответствии навыков. Допуск решают руководитель и People Business Partner.",
+    "source_file": "data/raw/handbook/leadership/underperformance.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L113",
+    "source_page_url": "https://handbook.gitlab.com/handbook/leadership/underperformance/",
+    "evidence": [
+      {
+        "line": 113,
+        "quote": "team members are generally not eligible for transfer to other roles within GitLab.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L113"
+      },
+      {
+        "line": 113,
+        "quote": "If the underperformance is exclusively a result of a skills mismatch",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L113"
+      },
+      {
+        "line": 113,
+        "quote": "at the discretion of your manager and People Business Partner.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/leadership/underperformance.txt#L113"
+      }
+    ]
+  },
+  {
+    "id": "Q037",
+    "question": "Как GitLab квалифицирует сознательную подачу к возмещению личной покупки, которую политика расходов не покрывает?",
+    "expected_answer": "Это нарушение Code of Business Conduct & Ethics.",
+    "source_file": "data/raw/handbook/finance/spending-company-money.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/spending-company-money.txt#L11",
+    "source_page_url": "https://handbook.gitlab.com/handbook/finance/spending-company-money/",
+    "evidence": [
+      {
+        "line": 11,
+        "quote": "knowingly submit expenses for reimbursement for personal purchases that are not covered in the expense policy, this is a violation of our Code of Business Conduct & Ethics.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/finance/spending-company-money.txt#L11"
+      }
+    ]
+  },
+  {
+    "id": "Q038",
+    "question": "Для каких четырёх групп указан кодекс делового поведения и этики GitLab?",
+    "expected_answer": "Директора. Должностные лица. Сотрудники. Подрядчики.",
+    "source_file": "data/raw/handbook/legal/gitlab-code-of-business-conduct-and-ethics.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/legal/gitlab-code-of-business-conduct-and-ethics.txt#L3",
+    "source_page_url": "https://handbook.gitlab.com/handbook/legal/gitlab-code-of-business-conduct-and-ethics/",
+    "evidence": [
+      {
+        "line": 3,
+        "quote": "Code of Business Conduct and Ethics for Directors, Officers, Employees and Contractors",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/legal/gitlab-code-of-business-conduct-and-ethics.txt#L3"
+      }
+    ]
+  },
+  {
+    "id": "Q039",
+    "question": "Какие сведения об устройстве нужно передать IT Ops до конца онбординга?",
+    "expected_answer": "Подтверждение шифрования устройства. Серийный номер устройства.",
+    "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L28",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+    "evidence": [
+      {
+        "line": 28,
+        "quote": "evidence of device encryption and device serial number must be provided to IT Ops prior to the completion of onboarding period.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L28"
+      }
+    ]
+  },
+  {
+    "id": "Q040",
+    "question": "Как GitLab настраивает Jamf на покупаемых им Mac и когда установка нужна при покупке Mac сотрудником с возмещением?",
+    "expected_answer": "Mac, закупленные GitLab, поставляются с настроенным Jamf. При покупке Mac сотрудником с возмещением Jamf устанавливают в рамках задач безопасности первого дня.",
+    "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L30",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+    "evidence": [
+      {
+        "line": 30,
+        "quote": "All macOS laptops procured by GitLab will come configured with Jamf. GitLab Team Members procuring and expensing Mac Laptops will require Jamf to be installed as part of their Day 1 Security tasks.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L30"
+      }
+    ]
+  },
+  {
+    "id": "Q041",
+    "question": "Разрешено ли пересылать конфиденциальные письма на личную почту и включать автоматическую переадресацию из рабочего аккаунта?",
+    "expected_answer": "Пересылка конфиденциальных рабочих писем на личный внешний адрес запрещена. Автоматическая переадресация из рабочего аккаунта запрещена.",
+    "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L103",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+    "evidence": [
+      {
+        "line": 103,
+        "quote": "Forwarding of confidential business emails or documents to personal external email addresses is prohibited. Automated forwarding of emails from a team member account is also prohibited.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L103"
+      }
+    ]
+  },
+  {
+    "id": "Q042",
+    "question": "Когда требуется вернуть вычислительную технику GitLab и можно ли запросить возврат ещё до увольнения?",
+    "expected_answer": "Вычислительную технику GitLab возвращают при прекращении работы. Компания вправе запросить возврат имущества в период работы независимо от оценки его стоимости.",
+    "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L111",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+    "evidence": [
+      {
+        "line": 111,
+        "quote": "All GitLab-owned computing resources must be returned upon separation from the company.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L111"
+      },
+      {
+        "line": 111,
+        "quote": "Team Members must return any GitLab-Owned Assets -- irrespective of their valuation -- if they are specifically requested to do so either during their tenure with GitLab or upon offboarding.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L111"
+      }
+    ]
+  },
+  {
+    "id": "Q043",
+    "question": "Чьё одобрение нужно для инструментов, которые отправляют скриншоты на внешние сайты, и где обычно хранить скриншоты?",
+    "expected_answer": "Требуется явное одобрение Security и Legal. Скриншоты хранят локально или в папках Google Drive, связанных с рабочим аккаунтом GitLab.",
+    "source_file": "data/raw/handbook/people-group/acceptable-use-policy.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L96",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/",
+    "evidence": [
+      {
+        "line": 96,
+        "quote": "is prohibited without the explicit approval of the Security and Legal Departments.  Screenshots should be stored locally or within Google drive folders associated with your GitLab.com account.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/acceptable-use-policy.txt#L96"
+      }
+    ]
+  },
+  {
+    "id": "Q044",
+    "question": "Что должно быть в письменном описании жалобы на харассмент и как обращаются с такими сообщениями?",
+    "expected_answer": "Нужно описать действия, которые вызвали обеспокоенность. Нужно указать даты и время. Нужно назвать участников и свидетелей. Сообщение рассматривают конфиденциально.",
+    "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L94",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+    "evidence": [
+      {
+        "line": 94,
+        "quote": "including any action(s) causing concern, the dates and times such actions occurred, and the names of anyone involved, including the participants and witnesses.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L94"
+      },
+      {
+        "line": 94,
+        "quote": "handled confidentially.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L94"
+      }
+    ]
+  },
+  {
+    "id": "Q045",
+    "question": "Кому руководитель должен немедленно сообщить о харассменте и что сделать во время и после расследования?",
+    "expected_answer": "Сообщить People Business Partner. Принимать меры против ответных действий и повторения проступка во время и после расследования.",
+    "source_file": "data/raw/handbook/people-group/anti-harassment.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L101",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/anti-harassment/",
+    "evidence": [
+      {
+        "line": 101,
+        "quote": "Ensure that any form of harassment or misconduct is immediately reported to People Business Partner.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L101"
+      },
+      {
+        "line": 102,
+        "quote": "Take appropriate action to prevent retaliation, or the alleged misconduct from recurring, during and after an investigation.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/anti-harassment.txt#L102"
+      }
+    ]
+  },
+  {
+    "id": "Q046",
+    "question": "Требуют ли действий автоматические письма рабочих систем, полученные в родительском отпуске?",
+    "expected_answer": "Такие письма можно игнорировать, они не требуют действий.",
+    "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L24",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+    "evidence": [
+      {
+        "line": 24,
+        "quote": "Please disregard these emails - they do not require any action from you.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L24"
+      }
+    ]
+  },
+  {
+    "id": "Q047",
+    "question": "На сколько продлевается родительский отпуск, если на него приходятся четыре плановых Family and Friends Days?",
+    "expected_answer": "Родительский отпуск продлевается на четыре дня.",
+    "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L16",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+    "evidence": [
+      {
+        "line": 16,
+        "quote": "your parental leave will be extended by 4 days.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L16"
+      }
+    ]
+  },
+  {
+    "id": "Q048",
+    "question": "Предоставляется ли оплачиваемый emergency leave с первого рабочего дня и для каких ситуаций он предназначен?",
+    "expected_answer": "Это оплачиваемое отсутствие, доступное с первого рабочего дня. Оно предназначено для неожиданных ситуаций, например стихийных бедствий или других чрезвычайных событий.",
+    "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L92",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+    "evidence": [
+      {
+        "line": 92,
+        "quote": "Emergency leave provides paid time away from work to use in unexpected scenarios such as natural disasters, community emergencies, or any other catastrophe. This benefit is available to all team members on their first day of work.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/leave-types.txt#L92"
+      }
+    ]
+  },
+  {
+    "id": "Q049",
+    "question": "С какого срока больничный считается leave of absence и где сотрудник из США подаёт запрос?",
+    "expected_answer": "С шести дней отсутствия. В США запрос подают в Tilt через Okta.",
+    "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt#L124",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+    "evidence": [
+      {
+        "line": 124,
+        "quote": "Sick absences that are 6 days or longer are considered a leave of absence.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt#L124"
+      },
+      {
+        "line": 126,
+        "quote": "USA: Please submit your Leave request to Tilt (accessed through Okta).",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt#L126"
+      }
+    ]
+  },
+  {
+    "id": "Q050",
+    "question": "Можно ли в Workday использовать государственный праздник на половину дня?",
+    "expected_answer": "Такой праздник списывается целым днём. Использовать часть дня нельзя.",
+    "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+    "source_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt#L79",
+    "source_page_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+    "evidence": [
+      {
+        "line": 79,
+        "quote": "Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.",
+        "github_url": "https://github.com/mbdrsystem2024/multi-agent-corrective-rag/blob/main/data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt#L79"
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "id": "Q013",
+  "mode": "auditor",
+  "status": "ok",
+  "result": {
+    "question": "Сколько оплачиваемых больничных дней доступно сотруднику GitLab и с какого момента?",
+    "mode": "auditor",
+    "requirements": [
+      {
+        "text": "Определить количество доступных оплачиваемых дней больничного для сотрудника GitLab.",
+        "query": "paid sick leave entitlement",
+        "id": "R1"
+      },
+      {
+        "text": "Установить момент, с которого сотрудник GitLab получает право на использование оплачиваемых больничных дней.",
+        "query": "sick leave eligibility start date",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:16",
+        "text": "GitLab’s Sick Time policy is administered concurrently with any statutory sick leave for which you may be eligible.\nEach GitLab team member may use up to 25 paid sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\nWhat does a rolling 12-month period mean? A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.",
+        "section": "Time Off Types / Sick Time Eligibility and Coverage",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 107,
+        "line_end": 109,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      },
+      {
+        "id": "handbook/people-group/time-off-and-absence/time-off-types.txt:25",
+        "text": "GitLab's Caregiver Sick Time policy is administered concurrently with any statutory family care leave for which you may be eligible.\nIf you live in a country or state where a statutory benefit is available, you will be required to apply for statutory leave pay (if eligible), and GitLab will supplement your pay to equal 100% of your weekly wages. You will not receive more than 100% of your wages with statutory leave and Caregiver Leave combined.\nEach GitLab team member may use up to 25 paid caregiver sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\nWhat does a rolling 12-month period mean? A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.",
+        "section": "Time Off Types / Caregiver Sick Time Eligibility and Coverage",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/time-off-types.txt",
+        "line_start": 167,
+        "line_end": 170,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудникам GitLab доступно до 25 оплачиваемых дней больничного в течение скользящего 12-месячного периода.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Право на использование оплачиваемых больничных дней у сотрудника GitLab возникает с первого дня работы.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        ],
+        "id": "C2"
+      }
+    ],
+    "review": null,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "full",
+        "claim_ids": [
+          "C1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        ],
+        "missing": "",
+        "query": ""
+      },
+      {
+        "requirement_id": "R2",
+        "status": "full",
+        "claim_ids": [
+          "C2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        ],
+        "missing": "",
+        "query": ""
+      }
+    ],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "paid sick leave entitlement",
+          "sick leave eligibility start date"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:16",
+          "handbook/people-group/time-off-and-absence/time-off-types.txt:25"
+        ],
+        "coverage": [
+          {
+            "requirement_id": "R1",
+            "status": "full",
+            "claim_ids": [
+              "C1"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+            ],
+            "missing": "",
+            "query": ""
+          },
+          {
+            "requirement_id": "R2",
+            "status": "full",
+            "claim_ids": [
+              "C2"
+            ],
+            "evidence_ids": [
+              "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+            ],
+            "missing": "",
+            "query": ""
+          }
+        ]
+      }
+    ],
+    "stop_reason": "covered",
+    "usage": {
+      "calls": 4,
+      "input_tokens": 9268,
+      "output_tokens": 622,
+      "total_tokens": 9890,
+      "calls_with_usage": 4
+    },
+    "latency_seconds": 17.663338799990015
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 3,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "denominator": {
+      "answer_completeness": 3,
+      "faithfulness": 2,
+      "citation_precision": 2
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/time-off-types.txt:16"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:08:01.442755+00:00"
+}

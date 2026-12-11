@@ -1,0 +1,144 @@
+{
+  "id": "Q016",
+  "mode": "standard",
+  "status": "ok",
+  "result": {
+    "question": "Обязан ли сотрудник GitLab отвечать на рабочие письма и согласовывать документы во время родительского отпуска?",
+    "mode": "standard",
+    "requirements": [
+      {
+        "text": "Обязан ли сотрудник GitLab отвечать на рабочие письма во время родительского отпуска?",
+        "query": "parental leave email communication policy",
+        "id": "R1"
+      },
+      {
+        "text": "Обязан ли сотрудник GitLab согласовывать документы во время родительского отпуска?",
+        "query": "parental leave document approval requirements",
+        "id": "R2"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "handbook/people-group/time-off-and-absence/leave-types.txt:4",
+        "text": "As you prepare for your parental leave, please note the following:\nNo Work Required During Your Leave: You are not required to log into any GitLab systems, review or approve compensation documents, or respond to any work-related emails or deadlines.\nAutomated System Emails: You may receive automated emails from our systems during your leave. Please disregard these emails - they do not require any action from you.\nApprovals: Any required approvals will be handled by the team or when you return from leave. You will not be disadvantaged for being unable to complete approvals during your protected leave period, and your compensation components will be preserved and addressed appropriately upon your return.\nIf you have questions before your leave begins, please contact leaves@gitlab.com.",
+        "section": "Leave Types / Eligibility, Entitlement and Planning Your Leave",
+        "source_file": "data/raw/handbook/people-group/time-off-and-absence/leave-types.txt",
+        "line_start": 21,
+        "line_end": 27,
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+        "effective_date": null,
+        "authority": null
+      }
+    ],
+    "claims": [
+      {
+        "text": "Сотрудник GitLab не обязан отвечать на рабочие письма во время родительского отпуска.",
+        "requirement_ids": [
+          "R1"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        ],
+        "id": "C1"
+      },
+      {
+        "text": "Сотрудник GitLab не обязан согласовывать документы во время родительского отпуска.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        ],
+        "id": "C2"
+      },
+      {
+        "text": "Необходимые согласования документов во время отпуска сотрудника выполняются командой или переносятся на период после его возвращения.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        ],
+        "id": "C3"
+      },
+      {
+        "text": "Сотрудник не несет негативных последствий за невозможность выполнения согласований во время защищенного периода родительского отпуска.",
+        "requirement_ids": [
+          "R2"
+        ],
+        "evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        ],
+        "id": "C4"
+      }
+    ],
+    "review": null,
+    "coverage": [],
+    "iterations": [
+      {
+        "index": 1,
+        "queries": [
+          "parental leave email communication policy",
+          "parental leave document approval requirements"
+        ],
+        "new_evidence_ids": [
+          "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        ],
+        "coverage": []
+      }
+    ],
+    "stop_reason": "single_pass",
+    "usage": {
+      "calls": 3,
+      "input_tokens": 8065,
+      "output_tokens": 673,
+      "total_tokens": 8738,
+      "calls_with_usage": 3
+    },
+    "latency_seconds": 15.659114600013709
+  },
+  "evaluation": {
+    "numerator": {
+      "answer_completeness": 3,
+      "faithfulness": 4,
+      "citation_precision": 4
+    },
+    "denominator": {
+      "answer_completeness": 3,
+      "faithfulness": 4,
+      "citation_precision": 4
+    },
+    "judgement": {
+      "covered_fact_ids": [
+        1,
+        2,
+        3
+      ],
+      "supported_claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "valid_citations": [
+        {
+          "claim_id": "C1",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        },
+        {
+          "claim_id": "C2",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        },
+        {
+          "claim_id": "C3",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        },
+        {
+          "claim_id": "C4",
+          "evidence_id": "handbook/people-group/time-off-and-absence/leave-types.txt:4"
+        }
+      ]
+    }
+  },
+  "recorded_at_utc": "2026-12-11T15:13:46.250225+00:00"
+}
