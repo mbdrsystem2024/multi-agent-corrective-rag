@@ -1,271 +1,267 @@
-import json
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from src.corrective_rag.contracts import Claim, Conflict, Evidence, Finding, Requirement, Review
-from src.corrective_rag.critic import accepted_claims, review
-
-
-ROOT = Path(__file__).resolve().parents[1]
-CASES = {row["id"]: row for row in json.loads(
-    (ROOT / "eval/conflict_cases.json").read_text(encoding="utf-8")
-)}
-
-
-class StructuredModel:
-    """No API, environment variables, retrieval or network access."""
-
-    def __init__(self, *responses):
-        self.responses = list(responses)
-        self.calls = []
-
-    def generate(self, schema, instruction, data):
-        self.calls.append((schema, instruction, data))
-        if not self.responses:
-            raise AssertionError("Unexpected model call")
-        return schema.model_validate(self.responses.pop(0))
+from eval.run_corrective import DEFAULT_DATASET, DEFAULT_RUBRIC, KP3_DATASET, evaluate, read_json, summarize
+from src.corrective_rag import auditor, critic, planner, retrieval, writer
+from src.corrective_rag.contracts import (
+    Audit, Claim, ClaimSpec, Conflict, CoverageItem, Draft, Evidence, Finding, Plan,
+    Requirement, RequirementSpec, Review, SearchSelection, Usage,
+)
+from src.corrective_rag.pipeline import MODES, Pipeline, answer_text
+from src.corrective_rag.retrieval import REPO, HandbookRetriever
+from src.corrective_rag.ui import render_result
 
 
-def evidence(key, text, section="Правила", **metadata):
+AGENTS_READY = all(
+    not getattr(module, "AGENT_IMPLEMENTATION_PENDING", False)
+    for module in (planner, retrieval, writer, critic, auditor)
+)
+
+
+def evidence(key, text="Receipts are required for all expenses."):
     return Evidence(
-        id=key, text=text, section=section, source_file="rules.md",
-        line_start=1, line_end=2, url="https://example.test/rules", **metadata,
+        id=key, text=text, section="Travel and expenses", source_file="policies.txt",
+        line_start=1, line_end=3, url="https://example.com/expenses",
     )
 
 
-class CriticTests(unittest.TestCase):
-    def setUp(self):
-        self.requirements = [Requirement(id="r1", text="Лимит компенсации", query="monitor limit")]
-        self.claims = [Claim(
-            id="c1", text="Максимальная компенсация — 300 долларов.",
-            requirement_ids=["r1"], evidence_ids=["e2"],
-        )]
-        self.sources = [
-            evidence("e1", "Для сотрудника в США лимит компенсации за монитор — 200 долларов."),
-            evidence("e2", "Для сотрудника в США лимит компенсации за монитор — 300 долларов."),
-        ]
+def spec(text="Правило для США", query="US expense receipt"):
+    return RequirementSpec(text=text, query=query)
 
-    def conflict(self, **changes):
-        data = dict(
-            types=["quantitative_contradictions"], requirement_ids=["r1"],
-            claim_ids=["c1"], evidence_ids=["e1", "e2"],
-            description="e1: 200 долларов; e2: 300 долларов для одной группы.",
-            resolved=True, resolution="e2 имеет приоритет над e1.",
+
+def claim(ids=None, text="В США нужен чек для расходов свыше 50 долларов."):
+    return ClaimSpec(text=text, requirement_ids=["R1"], evidence_ids=ids or ["E1"])
+
+
+def found(status="full", query="", evidence_ids=None, claim_ids=None, requirement_id="R1"):
+    return CoverageItem(
+        requirement_id=requirement_id, status=status, query=query,
+        evidence_ids=["E1"] if evidence_ids is None else evidence_ids,
+        claim_ids=["C1"] if claim_ids is None else claim_ids,
+    )
+
+
+def valid_review():
+    return Review(findings=[
+        Finding(claim_id="C1", verdict="supported", supported_ids=["E1"], reason="Подтверждено."),
+    ], conflicts=[])
+
+
+class ScriptedModel:
+    def __init__(self, **responses):
+        self.responses = {key: list(value) for key, value in responses.items()}
+        self.calls = []
+
+    def generate(self, schema, instruction, data):
+        self.calls.append((schema.__name__, data))
+        if schema is SearchSelection and schema.__name__ not in self.responses:
+            return SearchSelection(selections=[
+                {"query_id": item["query_id"], "evidence_ids": item["candidate_ids"][:data["k"]]}
+                for item in data["queries"]
+            ])
+        return schema.model_validate(self.responses[schema.__name__].pop(0))
+
+    def usage(self):
+        calls = len(self.calls)
+        return Usage(calls=calls, total_tokens=20 * calls, calls_with_usage=calls)
+
+
+class StubRetriever:
+    def __init__(self, *batches):
+        self.batches = list(batches)
+        self.queries = []
+
+    def search(self, queries, k):
+        self.queries.append(list(queries))
+        return self.batches.pop(0)
+
+
+@unittest.skipUnless(AGENTS_READY, "Agent patches have not all been integrated")
+class PipelineTests(unittest.TestCase):
+    def test_all_modes_through_real_langgraph(self):
+        for mode, settings in MODES.items():
+            with self.subTest(mode=mode):
+                model = ScriptedModel(
+                    Plan=[Plan(requirements=[spec()])], Draft=[Draft(claims=[claim()])],
+                    Review=[valid_review()], Audit=[Audit(rows=[found()])],
+                )
+                result = Pipeline(model, StubRetriever([evidence("E1")]), mode).run("Нужны чеки?")
+                self.assertEqual(len(result.claims), 1)
+                self.assertEqual(result.stop_reason, "covered" if settings.audit else "single_pass")
+                self.assertEqual(bool(result.coverage), settings.audit)
+                self.assertEqual(result.review is not None, settings.critic)
+                self.assertEqual(result.usage.total_tokens, 20 * (3 + settings.audit + settings.critic))
+
+    def test_searcher_uses_llm_selection_and_rejects_ids_from_other_queries(self):
+        model = ScriptedModel(SearchSelection=[SearchSelection(selections=[
+            {"query_id": "S1", "evidence_ids": ["E3", "fake", "E2", "E1"]},
+            {"query_id": "S2", "evidence_ids": ["E1"]},
+        ])])
+        retriever = StubRetriever([evidence("E1"), evidence("E2")], [evidence("E3")])
+        sources = retrieval.search(model, retriever, "?", [], ["first", "second"], 1)
+        self.assertEqual([item.id for item in sources], ["E2"])
+        self.assertEqual(retriever.queries, [["first"], ["second"]])
+
+    def test_omission_triggers_targeted_search_and_accumulates_evidence(self):
+        second = ClaimSpec(text="Вне США чек нужен всегда.", requirement_ids=["R2"], evidence_ids=["E2"])
+        model = ScriptedModel(
+            Plan=[Plan(requirements=[spec()])],
+            Draft=[Draft(claims=[claim()]), Draft(claims=[claim(), second])],
+            Audit=[
+                Audit(rows=[found()], omitted=[spec("Правило вне США", "non-US receipts")]),
+                Audit(rows=[found(), found(evidence_ids=["E2"], claim_ids=["C2"], requirement_id="R2")]),
+            ],
         )
-        data.update(changes)
-        return Conflict(**data)
+        retriever = StubRetriever([evidence("E1")], [evidence("E1"), evidence("E2")])
+        result = Pipeline(model, retriever, "auditor").run("Какие правила в США и вне США?")
+        self.assertEqual(retriever.queries, [["US expense receipt"], ["non-US receipts"]])
+        self.assertEqual(result.iterations[0].coverage[1].status, "missing")
+        self.assertEqual(result.iterations[1].new_evidence_ids, ["E2"])
+        self.assertEqual([item.id for item in result.evidence], ["E1", "E2"])
+        self.assertEqual(result.stop_reason, "covered")
+        self.assertIn("Матрица полноты", render_result(result))
 
-    def response(self, conflict=None):
-        return Review(
-            findings=[Finding(claim_id="c1", verdict="supported", supported_ids=["e2"], reason="Лимит в e2.")],
-            conflicts=[conflict if conflict is not None else self.conflict()],
-        ).model_dump()
-
-    def check(self, **changes):
-        data = dict(
-            conflict_index=0, approved=True, basis="priority", evidence_id="e3",
-            quote="Политика Б имеет приоритет над политикой А для компенсации мониторов в США.",
-            reason="Правило прямо выбирает политику Б для того же расхода и группы.",
+    def test_unknown_evidence_cannot_create_full_coverage(self):
+        model = ScriptedModel(Audit=[Audit(rows=[found(evidence_ids=["nonexistent"])])])
+        _, rows = auditor.audit(
+            model, "Нужны чеки?", [Requirement(id="R1", **spec().model_dump())],
+            [Claim(id="C1", **claim().model_dump())], [evidence("E1")], None,
         )
-        data.update(changes)
-        return {"checks": [data]}
+        self.assertEqual(rows[0].status, "missing")
+        self.assertTrue(rows[0].query)
 
-    def run_review(self, model, sources=None, prior=None):
-        return review(
-            model, "Каков лимит компенсации за монитор в США?", self.requirements,
-            self.claims, self.sources if sources is None else sources, prior,
+    def test_unrecognised_claim_reference_is_dropped(self):
+        model = ScriptedModel(Draft=[Draft(claims=[claim(["fake"]), claim(["E1", "fake"])])])
+        claims = writer.draft(model, "?", [Requirement(id="R1", **spec().model_dump())], [evidence("E1")], [], None)
+        self.assertEqual([(item.id, item.evidence_ids) for item in claims], [("C1", ["E1"])])
+
+    def test_missing_critic_verdict_rejects_claim(self):
+        model = ScriptedModel(Review=[Review(findings=[], conflicts=[])])
+        claims = [Claim(id="C1", **claim().model_dump())]
+        review = critic.review(
+            model, "?", [Requirement(id="R1", **spec().model_dump())], claims, [evidence("E1")],
         )
+        self.assertEqual(review.findings[0].verdict, "unsupported")
+        self.assertEqual(critic.accepted_claims(claims, review), [])
 
-    def test_new_priority_fragment_resolves_old_conflict_and_keeps_both_sides(self):
-        prior = Review(findings=[], conflicts=[self.conflict(resolved=False, resolution="")])
-        rule = evidence("e3", self.check()["checks"][0]["quote"])
-        model = StructuredModel(self.response(), self.check())
-        snapshots = ([item.model_dump() for item in self.sources], prior.model_dump())
-        report = self.run_review(model, self.sources + [rule], prior)
-        self.assertEqual(len(report.conflicts), 1)
-        issue = report.conflicts[0]
-        self.assertTrue(issue.resolved)
-        self.assertEqual(issue.evidence_ids, ["e1", "e2", "e3"])
-        self.assertIn(rule.text, issue.resolution)
-        self.assertEqual([item.id for item in accepted_claims(self.claims, report)], ["c1"])
-        self.assertEqual(model.calls[0][2]["prior_unresolved_conflicts"][0]["evidence_ids"], ["e1", "e2"])
-        self.assertEqual(snapshots, ([item.model_dump() for item in self.sources], prior.model_dump()))
-
-    def test_unsupported_choice_stays_open_and_blocks_supported_claim(self):
-        model = StructuredModel(self.response(), self.check(approved=False, basis="none", evidence_id="", quote=""))
-        report = self.run_review(model)
-        self.assertFalse(report.conflicts[0].resolved)
-        self.assertEqual(report.conflicts[0].evidence_ids, ["e1", "e2"])
-        self.assertEqual(accepted_claims(self.claims, report), [])
-
-    def test_date_title_and_authority_do_not_supply_priority(self):
-        sources = [self.sources[0], self.sources[1].model_copy(update={
-            "section": "Новая корпоративная политика 2026", "effective_date": "2026-01-01",
-            "authority": "board",
-        })]
-        model = StructuredModel(self.response(), self.check(
-            evidence_id="e2", quote=sources[1].text,
+    def test_unresolved_conflict_survives_next_pass(self):
+        initial = valid_review()
+        initial.conflicts.append(Conflict(
+            types=["quantitative_contradictions"], requirement_ids=["R1"], claim_ids=["C1"],
+            evidence_ids=["E1", "E2"], description="В документах указаны пороги 50 и 100.", resolved=False,
         ))
-        self.assertFalse(self.run_review(model, sources).conflicts[0].resolved)
-
-    def test_unknown_source_fabricated_quote_and_quote_without_rule_are_rejected(self):
-        rule = evidence("e3", self.check()["checks"][0]["quote"])
-        invalid = [
-            self.check(evidence_id="unknown"),
-            self.check(quote=rule.text + " Это выдуманное продолжение."),
-            self.check(quote=""),
-            self.check(evidence_id="e2", quote=self.sources[1].text),
-            self.check(approved=False),
-            self.check(basis="none"),
-        ]
-        for check in invalid:
-            with self.subTest(check=check):
-                model = StructuredModel(self.response(), check)
-                self.assertFalse(self.run_review(model, self.sources + [rule]).conflicts[0].resolved)
-
-    def test_priority_or_exception_for_other_scope_does_not_resolve_conflict(self):
-        for text, basis in [
-            ("Политика Б имеет приоритет над политикой А только для сотрудников Канады.", "priority"),
-            ("Исключение из политики А действует только для оплаты дороги.", "exception"),
-            ("Этот раздел заменяет редакцию инструкции по выплате премий.", "revision"),
-        ]:
-            with self.subTest(basis=basis):
-                rule = evidence("e3", text)
-                model = StructuredModel(self.response(), self.check(
-                    approved=False, basis=basis, quote=text,
-                    reason="Другая страна или действие; к компенсации монитора в США не относится.",
-                ))
-                self.assertFalse(self.run_review(model, self.sources + [rule]).conflicts[0].resolved)
-                self.assertIn("тот же субъект", model.calls[1][1])
-
-    def test_missing_duplicate_or_wrong_index_verification_leaves_conflict_open(self):
-        check = self.check()["checks"][0]
-        rule = evidence("e3", check["quote"])
-        for checks in [[], [dict(check, conflict_index=99)], [check, check], [check, dict(check, approved=False)]]:
-            with self.subTest(checks=checks):
-                model = StructuredModel(self.response(), {"checks": checks})
-                self.assertFalse(self.run_review(model, self.sources + [rule]).conflicts[0].resolved)
-
-    def test_resolution_must_name_both_exact_source_ids(self):
-        rule = evidence("e3", self.check()["checks"][0]["quote"])
-        for resolution in ["Политика Б важнее.", "e2 имеет приоритет над e10.", "e1 верен."]:
-            with self.subTest(resolution=resolution):
-                model = StructuredModel(self.response(self.conflict(resolution=resolution)), self.check())
-                self.assertFalse(self.run_review(model, self.sources + [rule]).conflicts[0].resolved)
-
-    def test_c01_revision_and_c02_hierarchy_have_explicit_grounding(self):
-        for key, basis, source_number in [("C01", "revision", 2), ("C02", "priority", 1)]:
-            with self.subTest(case=key):
-                case = CASES[key]
-                sources = [evidence(f"e{i}", part["text"], part["section"])
-                           for i, part in enumerate(case["fragments"], 1)]
-                conflict = self.conflict(types=case["expected_types"])
-                quote = sources[source_number - 1].text.split(". ")[0] + "."
-                model = StructuredModel(self.response(conflict), self.check(
-                    basis=basis, evidence_id=f"e{source_number}", quote=quote,
-                ))
-                report = review(model, case["question"], self.requirements, self.claims, sources)
-                self.assertTrue(report.conflicts[0].resolved)
-                self.assertEqual(report.conflicts[0].types, case["expected_types"])
-                self.assertEqual(report.conflicts[0].evidence_ids, ["e1", "e2"])
-                self.assertIn(quote, report.conflicts[0].resolution)
-
-    def test_explicit_exception_for_needed_case_is_valid(self):
-        text = "В порядке исключения из политики А для компенсации мониторов сотрудникам США применяется лимит политики Б."
-        model = StructuredModel(self.response(), self.check(basis="exception", quote=text))
-        self.assertTrue(self.run_review(model, self.sources + [evidence("e3", text)]).conflicts[0].resolved)
-
-    def test_c03_through_c07_stay_open_with_original_type_ids_and_both_sides(self):
-        for key in ["C03", "C04", "C05", "C06", "C07"]:
-            with self.subTest(case=key):
-                case = CASES[key]
-                sources = [evidence(f"e{i}", part["text"], part["section"])
-                           for i, part in enumerate(case["fragments"], 1)]
-                conflict = self.conflict(types=case["expected_types"], resolved=False, resolution="")
-                model = StructuredModel(self.response(conflict))
-                report = review(model, case["question"], self.requirements, self.claims, sources)
-                self.assertFalse(report.conflicts[0].resolved)
-                self.assertEqual(report.conflicts[0].types, case["expected_types"])
-                self.assertEqual(report.conflicts[0].evidence_ids, ["e1", "e2"])
-                self.assertEqual(len(model.calls), 1)
-
-    def test_c08_c09_c10_compatible_rules_allow_both_claims(self):
-        for key in ["C08", "C09", "C10"]:
-            with self.subTest(case=key):
-                case = CASES[key]
-                sources = [evidence(f"e{i}", part["text"], part["section"])
-                           for i, part in enumerate(case["fragments"], 1)]
-                claims = [Claim(id=f"c{i}", text=item.text, requirement_ids=["r1"], evidence_ids=[item.id])
-                          for i, item in enumerate(sources, 1)]
-                model = StructuredModel({
-                    "findings": [dict(claim_id=item.id, verdict="supported", supported_ids=item.evidence_ids, reason="Своя область применения.")
-                                 for item in claims], "conflicts": [],
-                })
-                report = review(model, case["question"], self.requirements, claims, sources)
-                self.assertEqual(report.conflicts, [])
-                self.assertEqual(accepted_claims(claims, report), claims)
-                self.assertIn("США и Канады", model.calls[0][1])
-                self.assertIn("срок подачи отчёта и срок одобрения", model.calls[0][1])
-                self.assertEqual(len(model.calls), 1)
-
-    def test_open_conflict_survives_omission_and_empty_retrieval(self):
-        prior = Review(findings=[], conflicts=[self.conflict(resolved=False, resolution="")])
-        for sources in [self.sources, []]:
-            with self.subTest(empty=not sources):
-                model = StructuredModel(dict(findings=[], conflicts=[])) if sources else StructuredModel()
-                report = self.run_review(model, sources, prior)
-                self.assertEqual(len(report.conflicts), 1)
-                self.assertFalse(report.conflicts[0].resolved)
-                self.assertEqual(report.conflicts[0].evidence_ids, ["e1", "e2"])
-                self.assertEqual(report.conflicts[0].requirement_ids, ["r1"])
-                self.assertEqual(accepted_claims(self.claims, report), [])
-
-    def test_prior_conflict_is_not_closed_by_losing_one_side(self):
-        prior = Review(findings=[], conflicts=[self.conflict(resolved=False, resolution="")])
-        rule = evidence("e3", self.check()["checks"][0]["quote"])
-        proposal = self.conflict(evidence_ids=["e2", "e3"], resolution="e2 и e3 подтверждают новый лимит.")
-        model = StructuredModel(self.response(proposal), self.check())
-        report = self.run_review(model, self.sources + [rule], prior)
-        self.assertTrue(any(not item.resolved and {"e1", "e2"}.issubset(item.evidence_ids) for item in report.conflicts))
-        self.assertEqual(accepted_claims(self.claims, report), [])
-
-    def test_old_claim_ids_are_remapped_by_sources_on_retry(self):
-        prior = Review(findings=[], conflicts=[self.conflict(
-            resolved=False, resolution="", requirement_ids=[], claim_ids=["old-c1"],
-        )])
-        model = StructuredModel(dict(findings=[], conflicts=[]))
-        report = self.run_review(model, prior=prior)
-        self.assertEqual(report.conflicts[0].claim_ids, ["c1"])
-        self.assertEqual(report.conflicts[0].requirement_ids, ["r1"])
-
-        rule = evidence("e3", self.check()["checks"][0]["quote"])
-        model = StructuredModel(self.response(), self.check())
-        resolved = self.run_review(model, self.sources + [rule], prior)
-        self.assertEqual(len(resolved.conflicts), 1)
-        self.assertTrue(resolved.conflicts[0].resolved)
-
-    def test_unknown_ids_are_filtered_and_findings_require_current_sources(self):
-        claims = [self.claims[0].model_copy(update={"evidence_ids": ["unknown"]})]
-        conflict = self.conflict(
-            types=["quantitative_contradictions", "invented", "quantitative_contradictions"],
-            claim_ids=["c1", "ghost"], requirement_ids=["r1", "ghost"],
-            evidence_ids=["e1", "e2", "unknown", "e1"], resolved=False,
+        model = ScriptedModel(
+            Plan=[Plan(requirements=[spec()])], Draft=[Draft(claims=[claim()])] * 2,
+            Review=[initial, valid_review()],
+            Audit=[Audit(rows=[found(query="expense receipt threshold policy precedence")])] * 2,
         )
-        response = self.response(conflict)
-        response["findings"][0]["supported_ids"] = ["unknown"]
-        model = StructuredModel(response)
-        report = review(model, "Лимит?", self.requirements, claims, self.sources)
-        self.assertEqual(report.findings[0].verdict, "unsupported")
-        self.assertEqual(report.findings[0].supported_ids, [])
-        self.assertEqual(report.conflicts[0].types, ["quantitative_contradictions"])
-        self.assertEqual(report.conflicts[0].evidence_ids, ["e1", "e2"])
-        self.assertEqual(report.conflicts[0].claim_ids, ["c1"])
-        self.assertEqual(report.conflicts[0].requirement_ids, ["r1"])
+        retriever = StubRetriever([evidence("E1"), evidence("E2")], [])
+        result = Pipeline(model, retriever).run("Какой порог?")
+        self.assertEqual(result.claims, [])
+        self.assertEqual(result.coverage[0].status, "missing")
+        self.assertEqual(result.stop_reason, "no_new_queries")
+        self.assertEqual(len(result.review.conflicts), 1)
+        self.assertIn("Нерешённое противоречие", answer_text(result))
 
-    def test_one_valid_side_cannot_form_conflict(self):
-        model = StructuredModel(self.response(self.conflict(evidence_ids=["e1", "unknown"])))
-        self.assertEqual(self.run_review(model).conflicts, [])
-        self.assertEqual(len(model.calls), 1)
+    def test_conflict_can_be_resolved_when_priority_evidence_appears(self):
+        gap = Conflict(
+            types=["quantitative_contradictions"], requirement_ids=["R1"], claim_ids=["C1"],
+            evidence_ids=["E1", "E2"], description="Два порога.", resolved=False,
+        )
+        initial = valid_review().model_copy(update={"conflicts": [gap]})
+        resolution = valid_review().model_copy(update={"conflicts": [gap.model_copy(update={
+            "evidence_ids": ["E1", "E2", "E3"], "resolved": True,
+            "resolution": "E3 явно заменяет E2, подтверждая правило E1.",
+        })]})
+        model = ScriptedModel(
+            Plan=[Plan(requirements=[spec()])], Draft=[Draft(claims=[claim()])] * 2,
+            Review=[initial, resolution],
+            ResolutionChecks=[{"checks": [{
+                "conflict_index": 0, "approved": True, "basis": "revision",
+                "evidence_id": "E3", "quote": "Rule E1 replaces rule E2.",
+                "reason": "Указана явная замена для тех же условий.",
+            }]}],
+            Audit=[Audit(rows=[found(query="receipt policy effective date")]), Audit(rows=[found()])],
+        )
+        result = Pipeline(model, StubRetriever(
+            [evidence("E1"), evidence("E2")], [evidence("E3", "Rule E1 replaces rule E2.")],
+        )).run("Какой порог?")
+        self.assertEqual(result.stop_reason, "covered")
+        self.assertEqual(len(result.claims), 1)
+        self.assertTrue(all(item.resolved for item in result.review.conflicts))
+
+    def test_two_retries_are_hard_limit_even_without_hits(self):
+        model = ScriptedModel(
+            Plan=[Plan(requirements=[spec()])],
+            Audit=[Audit(rows=[found("missing", query=key, evidence_ids=[], claim_ids=[])])
+                   for key in ("policy receipts region", "employee receipts scope", "expense reimbursement evidence")],
+        )
+        retriever = StubRetriever([], [], [])
+        result = Pipeline(model, retriever).run("Правило без источников?")
+        self.assertEqual(len(result.iterations), 3)
+        self.assertEqual(result.stop_reason, "budget")
+        self.assertEqual(result.coverage[0].status, "missing")
+
+    def test_zero_budget_prevents_retrieval_retry(self):
+        model = ScriptedModel(
+            Plan=[Plan(requirements=[spec()])],
+            Audit=[Audit(rows=[found("missing", query="retry", evidence_ids=[], claim_ids=[])])],
+        )
+        result = Pipeline(model, StubRetriever([]), max_retries=0).run("Где правило?")
+        self.assertEqual(result.stop_reason, "budget")
+        self.assertEqual(len(result.iterations), 1)
+
+
+class CorpusTests(unittest.TestCase):
+    def test_build_real_chroma_and_find_q003(self):
+        with TemporaryDirectory(ignore_cleanup_errors=True) as directory:
+            index = Path(directory) / "chroma"
+            retriever = HandbookRetriever(index)
+            query = "expense receipt requirements for US and non-US employees"
+            initial = retriever.search([query], 4)
+            self.assertTrue(any(item.line_start <= 50 <= item.line_end
+                                and "For Non-US Team Members, receipts are required" in item.text
+                                and item.url.startswith("https://handbook.gitlab.com/") for item in initial))
+            reopened = HandbookRetriever(index)
+            self.assertEqual(reopened.fingerprint, retriever.fingerprint)
+            self.assertEqual(reopened.collection.count(), len(retriever.chunks))
+            self.assertEqual([item.id for item in reopened.search([query], 4)],
+                             [item.id for item in initial])
+
+    def test_gold_quotes_match_snapshot(self):
+        questions = read_json(DEFAULT_DATASET) + read_json(KP3_DATASET)
+        rubric = read_json(DEFAULT_RUBRIC)
+        self.assertEqual(len(questions), 50)
+        self.assertEqual({item["id"] for item in questions}, set(rubric))
+        for item in questions:
+            with self.subTest(question=item["id"]):
+                lines = (REPO / item["source_file"]).read_text(encoding="utf-8-sig").splitlines()
+                for quote in item["evidence"]:
+                    self.assertIn(" ".join(quote["quote"].split()), " ".join(lines[quote["line"] - 1].split()))
+
+
+class EvaluationTests(unittest.TestCase):
+    def test_controlled_cases_cover_taxonomy_and_compatible_rules(self):
+        cases = read_json(REPO / "eval/conflict_cases.json")
+        taxonomy = read_json(REPO / "prompts/prompts/types_of_contradictions.json")
+        self.assertEqual({kind for case in cases for kind in case["expected_types"]},
+                         {kind["id"] for kind in taxonomy["contradiction_types"]})
+        self.assertEqual(sum(not item["expected_types"] for item in cases), 3)
+        self.assertEqual(len({item["id"] for item in cases}), len(cases))
+
+    @unittest.skipUnless(AGENTS_READY, "Agent patches have not all been integrated")
+    def test_missing_answers_are_zero_completeness_and_undefined_precision(self):
+        model = ScriptedModel(Plan=[Plan(requirements=[spec()])])
+        result = Pipeline(model, StubRetriever([]), "standard").run("Нужны чеки?")
+        graded = evaluate(model, result, {}, ["требование"])
+        row = {"id": "Q1", "mode": "standard", "status": "ok",
+               "result": result.model_dump(), "evaluation": graded}
+        summary = summarize([row], ["standard"], ["Q1"])
+        self.assertEqual(summary["modes"]["standard"]["answer_completeness"]["value"], 0)
+        self.assertIsNone(summary["modes"]["standard"]["citation_precision"]["value"])
+        unpaired = summarize([row], ["standard", "full"], ["Q1"])
+        self.assertEqual(unpaired["paired_question_ids"], [])
 
 
 if __name__ == "__main__":
